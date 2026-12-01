@@ -387,7 +387,7 @@ document.getElementById('stage').addEventListener('click',e=>{
 const lb=document.getElementById('lightbox');
 document.querySelectorAll('img.zoomable').forEach(im=>im.addEventListener('click',e=>{e.stopPropagation();lb.querySelector('img').src=im.src;lb.classList.add('on')}));
 if(lb)lb.addEventListener('click',e=>{e.stopPropagation();lb.classList.remove('on')});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&lb)lb.classList.remove('on')},true);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&lb)lb.classList.remove('on','tall')},true);
 // ---- blank table drag
 const KEY='fucai_blank_v3_transposed';
 const colorOf={};document.querySelectorAll('.tag').forEach(t=>colorOf[t.dataset.t]=getComputedStyle(t).backgroundColor);
