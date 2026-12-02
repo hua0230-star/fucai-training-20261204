@@ -319,6 +319,14 @@ small{font-size:15px;color:var(--muted);font-weight:400}
 .bot span{font-size:24px;font-weight:900;color:#fff}
 .s-div .bots{position:absolute;right:120px;top:50%;transform:translateY(-50%);margin:0;flex-direction:column;gap:34px}
 .s-div .bot img{width:150px;height:150px}
+/* 2026-12-02 斷行防護：避免手機字體放大／系統文字縮放／缺字型時標題跳行 */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{text-wrap:pretty}
+h1,h2,.sub{text-wrap:balance}
+h1,h2,.brand,.cv-sub,.cv-meta span,.div-t,.div-d,.toc-t,.st-t,.c9-t,.m3-t,.q-h,.ls-t,.tag,.chip,.wv-p,.pill,.bk-tag,.kt,.mo,.bot span,.link-tag,.imp-b,.cal-cap,.ax-k,.ax-q,.allbtn,.reg,.foot span,.chap{white-space:nowrap}
+
+.bk-d,.bk-t,.c9-d,.st-d,.ls-d,.m3-d,.ax-d,.pb-i,.shot-c,.note{text-wrap:balance}
+.eg-b,.evt{white-space:nowrap}
 </style></head>
 <body><div id="stage"><div id="deck"><section class="slide s-cover" data-title="封面"><div class="inner"><div class="cover">
 <div class="cv-left"><div class="brand">南一書局 ｜ 高中部業務教育訓練</div>
