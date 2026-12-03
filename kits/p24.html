@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 24 頁｜同期單自動提醒｜業務自製提示包</title><meta name="description" content="不用 LINE@，讓 AI 每週一整理「去年同期 ≥25 本」的學校與書目，即時找方向。">
+<meta property="og:type" content="website"><meta property="og:title" content="第 24 頁｜同期單自動提醒｜業務自製提示包"><meta property="og:description" content="不用 LINE@，讓 AI 每週一整理「去年同期 ≥25 本」的學校與書目，即時找方向。"><meta property="og:url" content="https://hua0230-star.github.io/fucai-training-20261204/kits/p24.html">
+<style>
+:root{--navy:#0B3D6E;--blue:#1565C0;--orange:#F08A24;--green:#1F9D55;--ink:#1B2733;--muted:#5B6B7B;--line:#E3E8EE;--bg:#F4F7FB}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px;text-wrap:pretty;overflow-wrap:anywhere}
+a{color:var(--blue)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header.hero{background:linear-gradient(135deg,#0B3D6E 0%,#1565C0 100%);color:#fff;padding:22px 0 26px}
+.brand{font-size:13px;letter-spacing:1px;color:#FFD9B0;font-weight:700}
+.crumb{display:inline-block;margin-top:6px;font-size:14px;color:#fff;opacity:.9;text-decoration:none;border:1px solid rgba(255,255,255,.5);border-radius:14px;padding:1px 10px}
+.pg{display:inline-block;background:var(--orange);color:#fff;font-weight:900;font-size:14px;border-radius:12px;padding:2px 12px;margin-top:14px;white-space:nowrap}
+h1{font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:clamp(26px,6.4vw,40px);line-height:1.3;margin:8px 0 6px;font-weight:900;text-wrap:balance}
+.lead{font-size:16px;opacity:.95;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.meta span{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:2px 12px;font-size:13px;white-space:nowrap}
+.dlbar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:800;border-radius:12px;padding:10px 16px;font-size:15px;white-space:nowrap;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-o{background:var(--orange);color:#fff}
+.btn-w{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-g{background:#06C755;color:#fff}
+.note-s{font-size:13px;color:var(--muted);margin-top:4px}
+main{padding:10px 0 30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px;margin:14px 0;box-shadow:0 2px 8px rgba(11,61,110,.05)}
+.card-p{border-left:6px solid var(--orange)}
+.card h3{font-size:20px;color:var(--navy);margin-bottom:10px;display:flex;gap:8px;align-items:flex-start;line-height:1.4;text-wrap:balance}
+.card h3 .ic{flex:none}
+.card p{margin:8px 0}
+.card ul,.card ol{padding-left:1.4em;margin:8px 0}
+.card li{margin:4px 0}
+.card blockquote{border-left:4px solid var(--orange);background:#FFF6EC;padding:8px 12px;border-radius:8px;margin:10px 0;font-size:15px}
+.tbl{overflow-x:auto;margin:10px 0;border-radius:10px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+.wide table{min-width:560px}
+th,td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#EEF3F9;color:var(--navy);white-space:nowrap}
+td:first-child{font-weight:700;color:var(--navy);min-width:3.2em}
+.kv td:first-child{width:28%}
+.c3 td:first-child{white-space:nowrap}
+.c3 td:nth-child(2){min-width:6.2em}
+@media(max-width:600px){.kv thead{display:none}.kv tr{display:block;border-bottom:1px solid var(--line);padding:8px 10px}.kv td{display:block;border:none;padding:2px 0;width:auto!important}.kv td:first-child{font-size:15px}}
+code{font-family:"Noto Sans Mono CJK TC","Consolas",monospace;background:#EEF3F9;border-radius:5px;padding:0 4px;font-size:.92em}
+.code{border:1px solid #C9D6E4;border-radius:12px;overflow:hidden;margin:12px 0;background:#F8FAFC}
+.code.prompt{border-color:var(--orange)}
+.code-h{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#EEF3F9;padding:6px 8px 6px 12px;font-size:13px;font-weight:800;color:var(--navy)}
+.prompt .code-h{background:#FFF1E2;color:#A4560B}
+.code-h span{white-space:nowrap}
+.cp{border:none;background:var(--navy);color:#fff;font-weight:800;font-size:14px;border-radius:10px;padding:7px 12px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.prompt .cp{background:var(--orange)}
+.cp.ok{background:var(--green)!important}
+.code-b{max-height:460px;overflow:auto}
+.code-b pre{margin:0;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.65}
+.code-b pre code{background:none;padding:0;font-family:"Noto Sans CJK TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",monospace}
+.demo{display:flex;gap:12px;align-items:center;background:#EAF3FF;border:2px dashed var(--blue);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.demo b{color:var(--navy)}
+.demo .ar{margin-left:auto;font-size:22px;color:var(--blue);flex:none}
+details.common{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 18px;margin:14px 0}
+details.common summary{cursor:pointer;font-weight:900;color:var(--navy);font-size:18px}
+details.common ol{padding-left:1.4em;margin-top:8px}
+details.common li{margin:6px 0}
+.dlcard{background:var(--navy);color:#fff;border-radius:16px;padding:18px;margin:18px 0}
+.dlcard h3{font-size:19px;margin-bottom:6px}
+.dlcard .fn{font-size:14px;opacity:.85;text-wrap:balance}
+.dlcard .dlbar{margin:12px 0 0}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:16px 0 28px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(30px);background:#1B2733;color:#fff;border-radius:20px;padding:8px 18px;font-weight:800;font-size:15px;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap;z-index:9}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.grid{display:grid;grid-template-columns:1fr;gap:14px;margin:16px 0}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.kit{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:6px solid var(--c);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);box-shadow:0 2px 8px rgba(11,61,110,.06)}
+.kit .k-pg{display:inline-block;align-self:flex-start;background:var(--c);color:#fff;font-weight:900;font-size:13px;border-radius:10px;padding:1px 10px;white-space:nowrap}
+.kit .k-t{font-size:21px;font-weight:900;color:var(--navy);margin:8px 0 2px;text-wrap:balance}
+.kit .k-n{font-size:14px;color:var(--muted);font-weight:700}
+.kit .k-d{font-size:15px;margin:6px 0 10px;text-wrap:balance}
+.kit .k-go{margin-top:auto;font-weight:900;color:var(--c);white-space:nowrap}
+.kit .k-o{font-size:13px;color:var(--muted);white-space:nowrap}
+</style></head><body><header class="hero"><div class="wrap"><div class="brand">南一書局｜高中部 輔材教育訓練・業務自製提示包</div><a class="crumb" href="index.html">← 回提示包總覽</a><br>
+<span class="pg">🔔 簡報第 24 頁</span><h1>同期單自動提醒</h1><p class="lead">不用 LINE@，讓 AI 每週一整理「去年同期 ≥25 本」的學校與書目，即時找方向。</p>
+<div class="meta"><span>產出：每週一提醒訊息</span><span>ChatGPT／Gemini／Claude 皆可</span></div>
+<div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/1vQuw1Z8tkzlUXhP7xU-gQxNhPygWQuEr/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=1vQuw1Z8tkzlUXhP7xU-gQxNhPygWQuEr" target="_blank" rel="noopener">⬇ 下載 .docx</a><a class="btn btn-g" id="lineShare" href="#" target="_blank" rel="noopener">分享到 LINE</a></div></div></header>
+<main class="wrap"><section class="card"><h3 id="必備資料"><span class="ic">📦</span>必備資料</h3>
+<div class="tbl kv"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>帳號</td>
+<td>一次性：任一 AI。每週自動：建議用 <strong>Gemini（個人 Google 帳號＋已連結 Google Workspace）</strong>；ChatGPT 的排程任務限制較多，見下方說明</td>
+</tr>
+<tr>
+<td>檔案</td>
+<td>「115總複習訂單統計 北區」的北一區／北二區分頁（欄位同第 6 頁：A 日期、C 學校、D 業務、E 訂購月份、F～AC 品項＋數量、AD 合計）</td>
+</tr>
+<tr>
+<td>自動版要放的地方</td>
+<td>把只含北一區／北二區分頁的檔案上傳到<strong>自己的 Google 雲端硬碟</strong>，並轉成 Google 試算表；檔名固定，例如「同期單_AI用」</td>
+</tr>
+<tr>
+<td>你要提供的參數</td>
+<td>自己的姓名（＝D 欄的值）、門檻本數（預設 25）、時間範圍（預設：往前 14 天、往後 28 天）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>去年的訂單不會再變動，所以同期單上傳一次就能用整個學年。只有拿到補齊資料的新版檔案時，才需要替換。</p>
+</blockquote>
+<p>簡報 LINE 訊息的實際格式（AI 版照這個格式輸出）：</p>
+<div class="code"><div class="code-h"><span>範例</span><button class="cp" type="button" data-t="c1">📋 一鍵複製</button></div><div class="code-b" id="c1"><pre class="text"><code>【輔材同期提醒｜王小明】2026/11/30
+
+前兩週（確認是否已訂）
+A 高中
+（書名）91本 11/27
+
+持續追蹤
+B 高中
+（書名）30本 12/4
+
+🆕 新進入（約3週後）
+C 高中
+（書名）50本 12/26</code></pre></div></div>
+<p>（上面的學校、書名、人名都是示意。簡報中的日期是「去年同期的訂購日」。）</p>
+</section><section class="card"><h3 id="步驟一次性"><span class="ic">👣</span>步驟（一次性）</h3>
+<ol type="1">
+<li>新對話上傳同期單檔案，貼上「提示詞 A」，把【】改成自己的資料。</li>
+<li>抽查 1～2 筆：回原檔看那所學校去年那天是不是真的訂了這本、這麼多本。</li>
+</ol>
+</section><section class="card"><h3 id="步驟每週一自動gemini-做法建議"><span class="ic">👣</span>步驟（每週一自動：Gemini 做法，建議）</h3>
+<ol type="1">
+<li>用<strong>個人 Google 帳號</strong>登入 gemini.google.com，確認「活動記錄（History）」已開啟，並在「已連結的應用程式」連結 Google Workspace（雲端硬碟／試算表）。</li>
+<li>把同期單上傳到雲端硬碟，轉成 Google 試算表，取一個固定檔名（例：同期單_AI用）。</li>
+<li>在 Gemini 貼上「提示詞 B（排程用）」。Gemini 會回覆排程摘要；到左側「已排定（Scheduled）」確認是<strong>每週一早上 8:00、台北時間</strong>。</li>
+<li>第一次執行後，對照原檔抽查。要調整門檻、時間範圍或格式時，直接在該排程的對話裡說，或在 Scheduled 頁面按「編輯」。</li>
+<li>限制（依 Google 說明，2026 年）：Gemini 的「任務（tasks）」排程目前<strong>不支援公司或學校帳號</strong>，只能用個人帳號；沒有付費方案時，只能選大概的時段（早上、白天、晚上），不能指定幾點。公司資料能不能放進個人帳號，請先問公司。</li>
+</ol>
+</section><section class="card"><h3 id="步驟chatgpt-做法"><span class="ic">👣</span>步驟（ChatGPT 做法）</h3>
+<ol type="1">
+<li>ChatGPT 的「排程任務（Scheduled tasks）」可以在一個對話裡建立，例如「每週一早上 8 點」。</li>
+<li><strong>限制</strong>：依 OpenAI 社群官方回覆（2026/06），排程任務在背景執行時<strong>讀不到已連結的 Google 雲端硬碟／試算表</strong>；在專案（Project）裡建立的任務，也讀不到專案裡上傳的檔案。請先測試：在上傳同期單的那個對話裡，貼上「提示詞 B」建立排程，看第一次自動執行有沒有真的讀到資料。</li>
+<li>如果讀不到：改成「半自動」，讓排程每週一提醒你，你點進一個已存好說明和同期單的 GPT 或專案，貼上「提示詞 A」。整個過程約 30 秒。</li>
+<li>Claude：目前以一次性使用為主。每週一手動打開事先建好的專案（Project，已上傳同期單），貼上提示詞 A 即可。</li>
+</ol>
+</section><section class="card card-p"><h3 id="完整提示詞-a一次性手動每週用"><span class="ic">💬</span>完整提示詞 A（一次性／手動每週用）</h3>
+<div class="code prompt"><div class="code-h"><span>完整提示詞</span><button class="cp" type="button" data-t="c2">📋 一鍵複製</button></div><div class="code-b" id="c2"><pre class="text"><code>我上傳的是「115總複習訂單統計 北區」（北一區、北二區分頁）。欄位：A 日期（訂購日）、B 經銷商、C 學校、D 業務、E 訂購月份、F 到 AC 是「品項欄（放書名）＋右邊的數量欄」成對出現、AD 合計、AE 備註。實際欄位以檔案第 1 列為準，若不同請先告訴我。
+
+請幫我做「輔材同期提醒」：
+【參數】
+- 業務：【王小明】（只看 D 欄等於這個名字的列）
+- 今天：【2026/12/07】（沒填就用今天的日期）
+- 去年同期基準日＝今天往前推一年
+- 團訂門檻：每一組「品項＋數量」數量 ≥【25】本才列入（各組獨立判斷，不跨列加總）
+- 不列入：「月考好試多」欄
+
+【分組規則】（以去年同期基準日為 0，比較每筆訂單的 A 欄日期）
+1. 前兩週（確認是否已訂）：去年訂購日在基準日前【14】天內（含）→ 今年這時候對方可能已經訂了，要確認
+2. 持續追蹤：去年訂購日在基準日後 0～【20】天 → 這幾週要持續跟進
+3. 🆕 新進入（約3週後）：去年訂購日在基準日後【21～28】天 → 這週開始準備提案
+（規則可以調整，若有更好的分法請在最後建議，但先照這個做。）
+
+【輸出格式】（純文字，方便貼到手機）
+第一行：【輔材同期提醒｜業務名】今天日期（YYYY/MM/DD）
+接著依「前兩週（確認是否已訂）」「持續追蹤」「🆕 新進入（約3週後）」三組列出；沒有資料的組別就不顯示。
+每筆兩行，筆與筆之間空一行：
+學校簡稱（去掉「市立、私立、國立、縣立」等字頭）
+書名 本數本 M/D（去年訂購日）
+同一校同一書名，如果去年其他月份也有 ≥25 本的訂單，在下一行補「本數本 M/D」。
+同一組內依去年訂購日排序。
+
+【最後附上】
+- 小結：本週要確認幾校、追蹤幾校、新準備幾校
+- 「本週建議行動」三點（依上面名單，例如先打電話確認哪幾校、準備哪些樣書），只能根據資料，不要捏造學校或數字
+- 如果檔案裡找不到這位業務的資料，直接告訴我，不要用別人的資料
+
+不要捏造任何數字；所有學校、書名、本數、日期都必須來自檔案。</code></pre></div></div>
+</section><section class="card card-p"><h3 id="完整提示詞-b排程用建立每週一自動執行"><span class="ic">💬</span>完整提示詞 B（排程用：建立每週一自動執行）</h3>
+<div class="code prompt"><div class="code-h"><span>完整提示詞</span><button class="cp" type="button" data-t="c3">📋 一鍵複製</button></div><div class="code-b" id="c3"><pre class="text"><code>請幫我建立一個排程：每週一早上 8:00（台北時間，UTC+8）自動執行以下任務，結果直接回覆在這個對話（如果可以，也寄一份到我的 Gmail）。
+
+任務內容：
+到我的 Google 雲端硬碟讀取試算表「【同期單_AI用】」（分頁「北一區」「北二區」）。欄位：A 日期（訂購日）、C 學校、D 業務、E 訂購月份、F 到 AC 是「品項欄（書名）＋右邊數量欄」成對出現、AD 合計。
+以「執行當天往前推一年」為去年同期基準日，只看 D 欄＝「【王小明】」的列，每組品項數量 ≥【25】本才列入（各組獨立判斷，「月考好試多」不列入），依去年訂購日分成：
+1. 前兩週（確認是否已訂）：基準日前 14 天內
+2. 持續追蹤：基準日後 0～20 天
+3. 🆕 新進入（約3週後）：基準日後 21～28 天
+輸出格式：
+第一行【輔材同期提醒｜【王小明】】執行日期（YYYY/MM/DD）
+各組下每筆兩行：學校簡稱（去掉市立／私立／國立等字頭）、「書名 本數本 M/D（去年訂購日）」；筆與筆之間空一行；沒資料的組別不顯示。
+最後附：本週確認／追蹤／新準備各幾校，以及根據名單的三點行動建議。
+所有內容都必須來自試算表，不可捏造；讀不到檔案時，請明確告訴我「讀取失敗」，不要用舊資料或猜測。
+
+建立後，請先用今天的日期試跑一次給我看。</code></pre></div></div>
+</section><section class="card"><h3 id="常見問題與檢查點"><span class="ic">❓</span>常見問題與檢查點</h3>
+<ul>
+<li><strong>排程結果是空的或寫「讀取失敗」</strong>：ChatGPT 排程很可能讀不到雲端硬碟（見上面限制），請改用 Gemini 或半自動做法。Gemini 的話，確認 Workspace 已連結、檔名完全相同。</li>
+<li><strong>想看別的範圍</strong>：直接說「新進入改成 4～6 週後」「門檻改成 50 本」。</li>
+<li><strong>跨年度</strong>：基準日往前推一年的那段期間，必須在檔案的資料區間內（115 總複習檔是 2025/10～2026/09）。超出區間就要換成對應學年的檔案。</li>
+<li><strong>檢查點</strong>： ① 抽 1 筆，回原檔核對學校、書名、本數、日期； ② 確認沒有混進其他業務的學校； ③ 確認沒有未滿 25 本的訂單； ④ 第一次排程執行後，確認時間是台北時間週一早上。</li>
+</ul>
+</section><details class="common"><summary>⚠️ 共同注意事項（資料安全・存檔方式）</summary><ol type="1">
+<li><strong>資料安全</strong>：訂單統計、業績、老師姓名都是公司內部資料。上傳到任何 AI 之前，請先確認公司是否允許，以及要用哪一個帳號（公司帳號或個人帳號）。只上傳需要的分頁，不要上傳含「獎金資料、個人帳業績、業績總表、排行」等分頁的整本活頁簿。最好另存一份只留「北一區／北二區」分頁的檔案再上傳。</li>
+<li><strong>不要貼任何密碼、token、內部系統網址</strong>給 AI。這份提示詞包裡也都沒有。</li>
+<li><strong>AI 會算錯</strong>：產出後至少抽查 2～3 筆數字，跟原始檔對一下（每章最後都有檢查點）。</li>
+<li><strong>HTML 檔怎麼存</strong>：AI 給你一整段程式碼後，把它全部複製，貼到記事本（Mac 用「文字編輯」，並改成純文字格式），另存成 <code>檔名.html</code>，編碼選 UTF-8。之後雙擊就會用瀏覽器打開。ChatGPT 或 Claude 若直接提供「下載檔案」按鈕，用下載的檔案更方便。</li>
+<li>提示詞裡用【中括號】標示的地方，請改成你自己的內容。</li>
+</ol>
+</details>
+<section class="dlcard"><h3>☁️ 提示包雲端檔</h3><div class="fn">業務自製提示包_<wbr>第24頁_<wbr>每週一同期提醒.docx</div><div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/1vQuw1Z8tkzlUXhP7xU-gQxNhPygWQuEr/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=1vQuw1Z8tkzlUXhP7xU-gQxNhPygWQuEr" target="_blank" rel="noopener">⬇ 下載 .docx</a></div><p class="note-s" style="color:#cfe0f3">內容同本頁，可存到自己的雲端或列印。</p></section></main>
+<footer>南一書局 高中部 輔材教育訓練延伸教材｜2026.12.04<br>本頁不含個人資料、密碼或內部系統連結</footer><div id="toast"></div><script>
+(function(){const t=document.getElementById('toast');function toast(s){t.textContent=s;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1600)}
+function fallback(s){const a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='-1000px';document.body.appendChild(a);a.select();a.setSelectionRange(0,s.length);let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const s=document.getElementById(b.dataset.t).innerText.replace(/\n$/,'');let ok=false;
+ try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(s);ok=true}}catch(e){}
+ if(!ok)ok=fallback(s);
+ if(ok){b.classList.add('ok');b.textContent='✓ 已複製';toast('已複製，貼到 AI 對話框即可');setTimeout(()=>{b.classList.remove('ok');b.textContent='📋 一鍵複製'},1800)}else{toast('請長按文字手動複製')}}));
+const sh=document.getElementById('lineShare');if(sh)sh.href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(location.href.split('#')[0]);})();
+</script></body></html>
