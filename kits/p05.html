@@ -79,7 +79,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:16px 0 28px}
 </style></head><body><header class="hero"><div class="wrap"><div class="brand">南一書局｜高中部 輔材教育訓練・業務自製提示包</div><a class="crumb" href="index.html">← 回提示包總覽</a><br>
 <span class="pg">🧩 簡報第 5 頁</span><h1>輔材波段預估空白表</h1><p class="lead">把對象標籤拖進「品項 × 月份」格子，邊做邊確認自己對市場與機會的掌握程度。</p>
 <div class="meta"><span>產出：單一 HTML 檔</span><span>ChatGPT／Gemini／Claude 皆可</span></div>
-<div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/1wGK72AxpWqh-2Y00i6EVKPE7lAD9-0TO/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=1wGK72AxpWqh-2Y00i6EVKPE7lAD9-0TO" target="_blank" rel="noopener">⬇ 下載 .docx</a><a class="btn btn-g" id="lineShare" href="#" target="_blank" rel="noopener">分享到 LINE</a></div></div></header>
+<div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/17EUVvHt1kIleXRRFkuu-1D4x4IMq2Z1u/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=17EUVvHt1kIleXRRFkuu-1D4x4IMq2Z1u" target="_blank" rel="noopener">⬇ 下載 .docx</a><a class="btn btn-g" id="lineShare" href="#" target="_blank" rel="noopener">分享到 LINE</a></div></div></header>
 <main class="wrap"><section class="card"><h3><span class="ic">🎯</span>成品示範</h3><a class="demo" href="https://hua0230-star.github.io/fucai-training-20261204/#5" target="_blank" rel="noopener"><span style="font-size:28px">🖥️</span><span><b>簡報第 5 頁：拖移標籤空白表（可實際拖拉操作）</b><br><span class="note-s">在輔材訓練簡報裡實際操作；用提示詞做出來的 HTML 會是同樣效果（建議用電腦開啟）</span></span><span class="ar">↗</span></a></section><section class="card"><h3 id="必備資料"><span class="ic">📦</span>必備資料</h3>
 <div class="tbl kv"><table>
 <thead>
@@ -159,9 +159,18 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:16px 0 28px}
 8. 表格右側或下方顯示「掌握度小結」：已填格數／總格數、每個品項已填幾個月、各標籤被用了幾次，並列出「完全沒有放標籤的月份」，提醒自己哪裡還是空白。
 9. 「列印／存成 PDF」按鈕（呼叫 window.print()，列印時隱藏按鈕）。
 
-請先列出你做了哪些功能，再給完整程式碼。</code></pre></div></div>
+請先簡短條列你做了哪些功能，然後依照下面的輸出規則給程式碼。
+
+【輸出規則（很重要，請照做）】
+1. 直接輸出完整程式碼：從 &lt;!DOCTYPE html&gt; 到 &lt;/html&gt; 全部放在同一個程式碼區塊，可以直接存成一個 .html 檔。
+2. 不要只給片段，也不要用「…其餘同上」「此處省略」「依此類推」等寫法省略任何部分。
+3. 不要先問我「需不需要完整版」，直接給完整版。
+4. 如果太長、一次輸出不完：在中斷處寫「（未完，請回覆『繼續』）」；我回「繼續」後，從中斷的那一行接著寫，不要重複前面，也不要重頭開始。
+5. 程式碼結束後，用 3 行說明怎麼存檔和打開（存成 .html、編碼 UTF-8、雙擊用瀏覽器開啟）。
+6. 之後我要求修改時，一律給修改後的「完整新版」程式碼，不要只給要改的那一段。</code></pre></div></div>
 </section><section class="card"><h3 id="常見問題與檢查點"><span class="ic">❓</span>常見問題與檢查點</h3>
 <ul>
+<li><strong>AI 只給一段程式碼，或先問「要不要完整程式碼」</strong>：直接回覆「請直接給我完整程式碼，一個檔案，從 <code>&lt;!DOCTYPE html&gt;</code> 到 <code>&lt;/html&gt;</code>，不要省略」。中途斷掉就回「繼續，從斷掉的那一行接著寫」。想先看效果再存檔：ChatGPT 可以開 Canvas（在輸入框的工具選單選「Canvas」），Gemini 也可以在輸入框選「Canvas」，寫好的 HTML 能直接按「預覽」查看，確認後再複製或下載（Claude 則會用 Artifacts 顯示預覽）。</li>
 <li><strong>拖不動</strong>：確認是用瀏覽器打開（不是在 Word 或記事本裡預覽）。如果平板上拖移會讓整頁捲動，請 AI「加上 touch-action:none，拖移時禁止頁面捲動」。</li>
 <li><strong>重開後資料不見</strong>：可能是用無痕模式，或換了電腦／瀏覽器。資料只存在原本那台電腦的那個瀏覽器裡；要交給主管就按「列印／存成 PDF」。</li>
 <li><strong>想換成自己的對象</strong>：直接改提示詞裡的【標籤】再請 AI 重做，或跟 AI 說「把『散單』改成『補習班』」。</li>
@@ -171,11 +180,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:16px 0 28px}
 <li><strong>資料安全</strong>：訂單統計、業績、老師姓名都是公司內部資料。上傳到任何 AI 之前，請先確認公司是否允許，以及要用哪一個帳號（公司帳號或個人帳號）。只上傳需要的分頁，不要上傳含「獎金資料、個人帳業績、業績總表、排行」等分頁的整本活頁簿。最好另存一份只留「北一區／北二區」分頁的檔案再上傳。</li>
 <li><strong>不要貼任何密碼、token、內部系統網址</strong>給 AI。這份提示詞包裡也都沒有。</li>
 <li><strong>AI 會算錯</strong>：產出後至少抽查 2～3 筆數字，跟原始檔對一下（每章最後都有檢查點）。</li>
-<li><strong>HTML 檔怎麼存</strong>：AI 給你一整段程式碼後，把它全部複製，貼到記事本（Mac 用「文字編輯」，並改成純文字格式），另存成 <code>檔名.html</code>，編碼選 UTF-8。之後雙擊就會用瀏覽器打開。ChatGPT 或 Claude 若直接提供「下載檔案」按鈕，用下載的檔案更方便。</li>
+<li><strong>HTML 檔怎麼存</strong>：AI 給你一整段程式碼後，把它全部複製，貼到記事本（Mac 用「文字編輯」，並改成純文字格式），另存成 <code>檔名.html</code>，編碼選 UTF-8。之後雙擊就會用瀏覽器打開。ChatGPT 或 Claude 若直接提供「下載檔案」按鈕，用下載的檔案更方便。如果 AI 只給片段，或問你要不要完整程式碼，就回「請直接給我完整程式碼，一個檔案，不要省略」。</li>
 <li>提示詞裡用【中括號】標示的地方，請改成你自己的內容。</li>
 </ol>
 </details>
-<section class="dlcard"><h3>☁️ 提示包雲端檔</h3><div class="fn">業務自製提示包_<wbr>第5頁_<wbr>拖移標籤.docx</div><div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/1wGK72AxpWqh-2Y00i6EVKPE7lAD9-0TO/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=1wGK72AxpWqh-2Y00i6EVKPE7lAD9-0TO" target="_blank" rel="noopener">⬇ 下載 .docx</a></div><p class="note-s" style="color:#cfe0f3">內容同本頁，可存到自己的雲端或列印。</p></section></main>
+<section class="dlcard"><h3>☁️ 提示包雲端檔</h3><div class="fn">業務自製提示包_<wbr>第5頁_<wbr>拖移標籤.docx</div><div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/17EUVvHt1kIleXRRFkuu-1D4x4IMq2Z1u/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=17EUVvHt1kIleXRRFkuu-1D4x4IMq2Z1u" target="_blank" rel="noopener">⬇ 下載 .docx</a></div><p class="note-s" style="color:#cfe0f3">內容同本頁，可存到自己的雲端或列印。</p></section></main>
 <footer>南一書局 高中部 輔材教育訓練延伸教材｜2026.12.04<br>本頁不含個人資料、密碼或內部系統連結</footer><div id="toast"></div><script>
 (function(){const t=document.getElementById('toast');function toast(s){t.textContent=s;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1600)}
 function fallback(s){const a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='-1000px';document.body.appendChild(a);a.select();a.setSelectionRange(0,s.length);let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
