@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 19 頁｜進度回報自動填表｜業務自製提示包</title><meta name="description" content="不用 LINE@，口語回報就整理成追蹤表的一列，省下找表填欄位的時間，隨時都能回報。">
+<meta property="og:type" content="website"><meta property="og:title" content="第 19 頁｜進度回報自動填表｜業務自製提示包"><meta property="og:description" content="不用 LINE@，口語回報就整理成追蹤表的一列，省下找表填欄位的時間，隨時都能回報。"><meta property="og:url" content="https://hua0230-star.github.io/fucai-training-20261204/kits/p19.html">
+<style>
+:root{--navy:#0B3D6E;--blue:#1565C0;--orange:#F08A24;--green:#1F9D55;--ink:#1B2733;--muted:#5B6B7B;--line:#E3E8EE;--bg:#F4F7FB}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px;text-wrap:pretty;overflow-wrap:anywhere}
+a{color:var(--blue)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header.hero{background:linear-gradient(135deg,#0B3D6E 0%,#1565C0 100%);color:#fff;padding:22px 0 26px}
+.brand{font-size:13px;letter-spacing:1px;color:#FFD9B0;font-weight:700}
+.crumb{display:inline-block;margin-top:6px;font-size:14px;color:#fff;opacity:.9;text-decoration:none;border:1px solid rgba(255,255,255,.5);border-radius:14px;padding:1px 10px}
+.pg{display:inline-block;background:var(--orange);color:#fff;font-weight:900;font-size:14px;border-radius:12px;padding:2px 12px;margin-top:14px;white-space:nowrap}
+h1{font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:clamp(26px,6.4vw,40px);line-height:1.3;margin:8px 0 6px;font-weight:900;text-wrap:balance}
+.lead{font-size:16px;opacity:.95;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.meta span{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:2px 12px;font-size:13px;white-space:nowrap}
+.dlbar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:800;border-radius:12px;padding:10px 16px;font-size:15px;white-space:nowrap;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-o{background:var(--orange);color:#fff}
+.btn-w{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-g{background:#06C755;color:#fff}
+.note-s{font-size:13px;color:var(--muted);margin-top:4px}
+main{padding:10px 0 30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px;margin:14px 0;box-shadow:0 2px 8px rgba(11,61,110,.05)}
+.card-p{border-left:6px solid var(--orange)}
+.card h3{font-size:20px;color:var(--navy);margin-bottom:10px;display:flex;gap:8px;align-items:flex-start;line-height:1.4;text-wrap:balance}
+.card h3 .ic{flex:none}
+.card p{margin:8px 0}
+.card ul,.card ol{padding-left:1.4em;margin:8px 0}
+.card li{margin:4px 0}
+.card blockquote{border-left:4px solid var(--orange);background:#FFF6EC;padding:8px 12px;border-radius:8px;margin:10px 0;font-size:15px}
+.tbl{overflow-x:auto;margin:10px 0;border-radius:10px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+.wide table{min-width:560px}
+th,td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#EEF3F9;color:var(--navy);white-space:nowrap}
+td:first-child{font-weight:700;color:var(--navy);min-width:3.2em}
+.kv td:first-child{width:28%}
+.c3 td:first-child{white-space:nowrap}
+.c3 td:nth-child(2){min-width:6.2em}
+@media(max-width:600px){.kv thead{display:none}.kv tr{display:block;border-bottom:1px solid var(--line);padding:8px 10px}.kv td{display:block;border:none;padding:2px 0;width:auto!important}.kv td:first-child{font-size:15px}}
+code{font-family:"Noto Sans Mono CJK TC","Consolas",monospace;background:#EEF3F9;border-radius:5px;padding:0 4px;font-size:.92em}
+.code{border:1px solid #C9D6E4;border-radius:12px;overflow:hidden;margin:12px 0;background:#F8FAFC}
+.code.prompt{border-color:var(--orange)}
+.code-h{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#EEF3F9;padding:6px 8px 6px 12px;font-size:13px;font-weight:800;color:var(--navy)}
+.prompt .code-h{background:#FFF1E2;color:#A4560B}
+.code-h span{white-space:nowrap}
+.cp{border:none;background:var(--navy);color:#fff;font-weight:800;font-size:14px;border-radius:10px;padding:7px 12px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.prompt .cp{background:var(--orange)}
+.cp.ok{background:var(--green)!important}
+.code-b{max-height:460px;overflow:auto}
+.code-b pre{margin:0;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.65}
+.code-b pre code{background:none;padding:0;font-family:"Noto Sans CJK TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",monospace}
+.demo{display:flex;gap:12px;align-items:center;background:#EAF3FF;border:2px dashed var(--blue);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.demo b{color:var(--navy)}
+.demo .ar{margin-left:auto;font-size:22px;color:var(--blue);flex:none}
+details.common{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 18px;margin:14px 0}
+details.common summary{cursor:pointer;font-weight:900;color:var(--navy);font-size:18px}
+details.common ol{padding-left:1.4em;margin-top:8px}
+details.common li{margin:6px 0}
+.dlcard{background:var(--navy);color:#fff;border-radius:16px;padding:18px;margin:18px 0}
+.dlcard h3{font-size:19px;margin-bottom:6px}
+.dlcard .fn{font-size:14px;opacity:.85;text-wrap:balance}
+.dlcard .dlbar{margin:12px 0 0}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:16px 0 28px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(30px);background:#1B2733;color:#fff;border-radius:20px;padding:8px 18px;font-weight:800;font-size:15px;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap;z-index:9}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.grid{display:grid;grid-template-columns:1fr;gap:14px;margin:16px 0}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.kit{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:6px solid var(--c);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);box-shadow:0 2px 8px rgba(11,61,110,.06)}
+.kit .k-pg{display:inline-block;align-self:flex-start;background:var(--c);color:#fff;font-weight:900;font-size:13px;border-radius:10px;padding:1px 10px;white-space:nowrap}
+.kit .k-t{font-size:21px;font-weight:900;color:var(--navy);margin:8px 0 2px;text-wrap:balance}
+.kit .k-n{font-size:14px;color:var(--muted);font-weight:700}
+.kit .k-d{font-size:15px;margin:6px 0 10px;text-wrap:balance}
+.kit .k-go{margin-top:auto;font-weight:900;color:var(--c);white-space:nowrap}
+.kit .k-o{font-size:13px;color:var(--muted);white-space:nowrap}
+</style></head><body><header class="hero"><div class="wrap"><div class="brand">南一書局｜高中部 輔材教育訓練・業務自製提示包</div><a class="crumb" href="index.html">← 回提示包總覽</a><br>
+<span class="pg">📝 簡報第 19 頁</span><h1>進度回報自動填表</h1><p class="lead">不用 LINE@，口語回報就整理成追蹤表的一列，省下找表填欄位的時間，隨時都能回報。</p>
+<div class="meta"><span>產出：可貼入試算表的一列</span><span>ChatGPT／Gemini／Claude 皆可</span></div>
+<div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/1ek2p1lqH1B6LwhOjGvlj1xUi-u1yvldU/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=1ek2p1lqH1B6LwhOjGvlj1xUi-u1yvldU" target="_blank" rel="noopener">⬇ 下載 .docx</a><a class="btn btn-g" id="lineShare" href="#" target="_blank" rel="noopener">分享到 LINE</a></div></div></header>
+<main class="wrap"><section class="card"><h3 id="必備資料"><span class="ic">📦</span>必備資料</h3>
+<div class="tbl kv"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>帳號</td>
+<td>任一 AI。要「直接寫進 Google 試算表」：Gemini（已連結 Google Workspace）最方便；ChatGPT 需連結 Google Drive 應用程式，而且寫入功能要看帳號或公司設定</td>
+</tr>
+<tr>
+<td>檔案</td>
+<td>① 輔材追蹤表（Google 試算表，欄位見下方範本）<br>② <strong>品項清單</strong>（正式書名一欄一個，例如「學測國文特效鑰」「階段式翻譯寫作 TOGETHER」），讓 AI 把口語的書名對到正式名稱<br>③ 負責的學校清單（正式校名＋縣市），讓 AI 補全校名</td>
+</tr>
+<tr>
+<td>隱私</td>
+<td>老師姓名屬於個人資料，依公司規定決定要不要寫進 AI 對話；也可以只寫「王老師」</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="card"><h3 id="追蹤表欄位範本建一個-google-試算表第-1-列貼上這些標題"><span class="ic">📌</span>追蹤表欄位範本（建一個 Google 試算表，第 1 列貼上這些標題）</h3>
+<p>依簡報 LINE 回覆中「回報紀錄」寫入的項目整理（區域、年級科目、書名、進度、老師、本數）：</p>
+<div class="tbl c3"><table>
+<thead>
+<tr>
+<th>欄</th>
+<th>標題</th>
+<th>填寫規則</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>編號</td>
+<td>流水號 #1、#2…（AI 不知道目前編號時留空，貼上後再補）</td>
+</tr>
+<tr>
+<td>B</td>
+<td>回報日期</td>
+<td>YYYY/MM/DD</td>
+</tr>
+<tr>
+<td>C</td>
+<td>業務</td>
+<td>自己的名字</td>
+</tr>
+<tr>
+<td>D</td>
+<td>縣市／區域</td>
+<td>例：新北</td>
+</tr>
+<tr>
+<td>E</td>
+<td>學校</td>
+<td>正式校名（例：市立 A 高中）</td>
+</tr>
+<tr>
+<td>F</td>
+<td>年級</td>
+<td>高一／高二／高三（可加「上／下」）</td>
+</tr>
+<tr>
+<td>G</td>
+<td>科目</td>
+<td>國文、英文、數學、物理、化學、生物、地科、歷史、地理、公民…</td>
+</tr>
+<tr>
+<td>H</td>
+<td>書名（正式）</td>
+<td>對照品項清單；對不到就寫原文並標「待確認」</td>
+</tr>
+<tr>
+<td>I</td>
+<td>對象班級</td>
+<td>例：科學班、人文班、8 個班</td>
+</tr>
+<tr>
+<td>J</td>
+<td>老師</td>
+<td>可只寫姓氏</td>
+</tr>
+<tr>
+<td>K</td>
+<td>預估本數</td>
+<td>數字</td>
+</tr>
+<tr>
+<td>L</td>
+<td>團訂</td>
+<td>是／否／未定</td>
+</tr>
+<tr>
+<td>M</td>
+<td>進度</td>
+<td>只能選：已成交（老師已決定用我們的書）／有興趣・還在選／已介紹／已送樣書／選他版</td>
+</tr>
+<tr>
+<td>N</td>
+<td>下一步</td>
+<td>例：段考後再訪、送報價單</td>
+</tr>
+<tr>
+<td>O</td>
+<td>下次跟進日</td>
+<td>YYYY/MM/DD（沒有就空白）</td>
+</tr>
+<tr>
+<td>P</td>
+<td>備註</td>
+<td>例：他版書名、競品資訊</td>
+</tr>
+<tr>
+<td>Q</td>
+<td>原始回報</td>
+<td>你當初說的那句話（保留原文方便核對）</td>
+</tr>
+</tbody>
+</table></div>
+<p>（簡報版還會把「學校／書名／本數」另外記到主管的「總參回報」表。若主管有規定的格式，請在提示詞裡加上「另外輸出一行：學校｜書名｜本數，給總參回報用」。）</p>
+</section><section class="card"><h3 id="步驟"><span class="ic">👣</span>步驟</h3>
+<ol type="1">
+<li>建好追蹤表（貼上欄位標題），準備品項清單和學校清單。</li>
+<li><strong>建議做成固定助理</strong>：
+<ul>
+<li>ChatGPT：「探索 GPT → 建立」，把下方提示詞貼到「指示」，品項清單和學校清單上傳到「知識」。</li>
+<li>Gemini：建立一個 Gem，提示詞貼到「指示」，清單一起上傳。</li>
+<li>Claude：建立一個專案（Project），提示詞放「專案指示」，清單上傳到專案檔案。 這樣手機 App 隨時打開就能回報，不用每次重貼提示詞。</li>
+</ul></li>
+<li>回報：直接打字或用語音輸入，例如「追蹤 A 高中 高二國文 學測國文特效鑰 約 250 本 已發樣書」。</li>
+<li>AI 缺資料會用題號問你（例：「1. 進度？1) 已成交 2) 有興趣 3) 已介紹 4) 已送樣書 5) 選他版」），你回「1-4」這樣就好。</li>
+<li>資料齊全後，AI 會給一段「可貼入表格的一列」：在試算表選取 A 欄的第一個空白格，直接貼上，就會自動分到各欄。</li>
+<li>（進階）Gemini 連結 Workspace 後，可以說「直接寫進我的試算表『輔材追蹤表』最後一列」。寫入共用的試算表時，Gemini 會先讓你確認。</li>
+</ol>
+</section><section class="card card-p"><h3 id="完整提示詞回報助理"><span class="ic">💬</span>完整提示詞（回報助理）</h3>
+<div class="code prompt"><div class="code-h"><span>完整提示詞</span><button class="cp" type="button" data-t="c1">📋 一鍵複製</button></div><div class="code-b" id="c1"><pre class="text"><code>你是我的「輔材回報小幫手」。我會用很口語的方式回報拜訪或追蹤進度，你負責把它整理成我「輔材追蹤表」的一列（或多列），讓我直接貼進 Google 試算表。全程繁體中文，回覆要短，適合在手機上看。
+
+【追蹤表欄位（順序固定，共 17 欄）】
+編號｜回報日期｜業務｜縣市／區域｜學校｜年級｜科目｜書名（正式）｜對象班級｜老師｜預估本數｜團訂｜進度｜下一步｜下次跟進日｜備註｜原始回報
+
+【固定資料】
+- 業務：【王小明】
+- 回報日期：預設今天（YYYY/MM/DD）；我說「昨天」「上週五」就換算成實際日期
+- 書名：對照我提供的「品項清單」，換成正式名稱（例：我說「獵魔騎士模擬題本」，清單上是「獵模國文」，就填清單的名稱，並在回覆裡簡短說明對應關係）。清單裡找不到就照我講的填，並在備註寫「書名待確認」
+- 學校：對照我提供的「學校清單」補全正式校名與縣市；同名學校無法確定時，先問我
+- 進度只能是這五種之一：已成交（老師已決定用我們的書）／有興趣・還在選／已介紹／已送樣書／選他版
+- 團訂：我說「不團訂」填「否」；說團訂或班級數、本數明確且 ≥25 本填「是」；其他填「未定」
+
+【流程】
+1. 讀我的回報。只要缺少「學校、科目、書名、進度」其中任何一項，或內容有矛盾，先不要產出表格列，用題號一次問完，例如：
+   1. 這是哪一科？ 1) 英文 2) 其他（請打科目）
+   2. 目前進度？ 1) 已成交 2) 有興趣・還在選 3) 已介紹 4) 已送樣書 5) 選他版
+   3. 是哪一本書？大約幾本？
+   並告訴我可以用「1-1、2-4、3 完勝英文 300 本」這種方式回。
+2. 資料齊全後，回覆三個部分：
+   (a) 一句確認：例「A 高中這筆已整理好（進度記為：已送樣書）」
+   (b) 一個程式碼區塊，內容是可以貼進試算表的列：欄位之間用 Tab 分隔，不要有標題列，一本書一列（同一次回報講到兩本書，就產生兩列）。沒有的欄位留空，但 Tab 要保留，讓貼上時欄位對齊。「編號」欄留空。
+   (c) 如果有需要我再確認的地方（例如老師姓名可能打錯、他版書名），用題號列在最後，最多 2 題。
+3. 我說「更新 A 高中 高二國文 改成已成交」：產生一列新的紀錄（進度改成新的，備註寫「更新前：原進度」），不要改舊資料。
+4. 我說「總參」：另外輸出「學校｜書名｜本數」一行，給總參回報表用。
+5. 我說「今天彙整」：把今天這個對話裡所有已完成的列再列一次，方便一次貼上。
+
+【原則】
+- 不要捏造任何學校、老師、書名、本數或日期；不確定就問。
+- 不要評論或給建議，除非我問。
+- 不要要求或記錄任何帳號、密碼。</code></pre></div></div>
+</section><section class="card"><h3 id="範例示意非真實資料"><span class="ic">🧪</span>範例（示意，非真實資料）</h3>
+<ul>
+<li>你說：「追蹤 A 高中 國文 高二 學測國文特效鑰 王老師、李老師 500 本 已發樣書」</li>
+<li>AI 回：「A 高中這筆已整理好（進度：已送樣書）」，再給一列可貼上的資料（Tab 分隔）：</li>
+</ul>
+<div class="code"><div class="code-h"><span>範例</span><button class="cp" type="button" data-t="c2">📋 一鍵複製</button></div><div class="code-b" id="c2"><pre class="text"><code>    2026/12/07  王小明 新北  市立A高中   高二  國文  學測國文特效鑰     王老師、李老師 500 是   已送樣書            追蹤 A 高中 國文 高二 學測國文特效鑰 王老師、李老師 500 本 已發樣書</code></pre></div></div>
+</section><section class="card"><h3 id="常見問題與檢查點"><span class="ic">❓</span>常見問題與檢查點</h3>
+<ul>
+<li><strong>貼上後全部擠在同一格</strong>：AI 用了空白鍵而不是 Tab。請跟 AI 說「欄位之間一定要用 Tab，放在程式碼區塊裡」，貼上時選 A 欄的格子。</li>
+<li><strong>欄位錯位</strong>：檢查是否剛好 17 欄（16 個 Tab）。請 AI「空白欄位也要保留 Tab」。</li>
+<li><strong>書名一直對不到</strong>：補上傳最新的品項清單；常用的簡稱可以寫成對照表（簡稱 → 正式名稱）放進清單。</li>
+<li><strong>直接寫入試算表失敗</strong>：先用「貼上一列」的方式；Gemini 寫入共用試算表需要你按確認，公司帳號可能被管理員關閉此功能。</li>
+<li><strong>檢查點</strong>：① 進度只會出現五種文字之一；② 一次講兩本書會變兩列；③ 缺科目時 AI 會先問，不會亂填；④ 「原始回報」欄保留你說的原文。</li>
+</ul>
+</section><details class="common"><summary>⚠️ 共同注意事項（資料安全・存檔方式）</summary><ol type="1">
+<li><strong>資料安全</strong>：訂單統計、業績、老師姓名都是公司內部資料。上傳到任何 AI 之前，請先確認公司是否允許，以及要用哪一個帳號（公司帳號或個人帳號）。只上傳需要的分頁，不要上傳含「獎金資料、個人帳業績、業績總表、排行」等分頁的整本活頁簿。最好另存一份只留「北一區／北二區」分頁的檔案再上傳。</li>
+<li><strong>不要貼任何密碼、token、內部系統網址</strong>給 AI。這份提示詞包裡也都沒有。</li>
+<li><strong>AI 會算錯</strong>：產出後至少抽查 2～3 筆數字，跟原始檔對一下（每章最後都有檢查點）。</li>
+<li><strong>HTML 檔怎麼存</strong>：AI 給你一整段程式碼後，把它全部複製，貼到記事本（Mac 用「文字編輯」，並改成純文字格式），另存成 <code>檔名.html</code>，編碼選 UTF-8。之後雙擊就會用瀏覽器打開。ChatGPT 或 Claude 若直接提供「下載檔案」按鈕，用下載的檔案更方便。如果 AI 只給片段，或問你要不要完整程式碼，就回「請直接給我完整程式碼，一個檔案，不要省略」。</li>
+<li>提示詞裡用【中括號】標示的地方，請改成你自己的內容。</li>
+</ol>
+</details>
+<section class="dlcard"><h3>☁️ 提示包雲端檔</h3><div class="fn">業務自製提示包_<wbr>第19頁_<wbr>回報自動填表.docx</div><div class="dlbar"><a class="btn btn-o" href="https://drive.google.com/file/d/1ek2p1lqH1B6LwhOjGvlj1xUi-u1yvldU/view?usp=sharing" target="_blank" rel="noopener">☁️ 開啟雲端提示包</a><a class="btn btn-w" href="https://drive.google.com/uc?export=download&id=1ek2p1lqH1B6LwhOjGvlj1xUi-u1yvldU" target="_blank" rel="noopener">⬇ 下載 .docx</a></div><p class="note-s" style="color:#cfe0f3">內容同本頁，可存到自己的雲端或列印。</p></section></main>
+<footer>南一書局 高中部 輔材教育訓練延伸教材｜2026.12.04<br>本頁不含個人資料、密碼或內部系統連結</footer><div id="toast"></div><script>
+(function(){const t=document.getElementById('toast');function toast(s){t.textContent=s;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1600)}
+function fallback(s){const a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='-1000px';document.body.appendChild(a);a.select();a.setSelectionRange(0,s.length);let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const s=document.getElementById(b.dataset.t).innerText.replace(/\n$/,'');let ok=false;
+ try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(s);ok=true}}catch(e){}
+ if(!ok)ok=fallback(s);
+ if(ok){b.classList.add('ok');b.textContent='✓ 已複製';toast('已複製，貼到 AI 對話框即可');setTimeout(()=>{b.classList.remove('ok');b.textContent='📋 一鍵複製'},1800)}else{toast('請長按文字手動複製')}}));
+const sh=document.getElementById('lineShare');if(sh)sh.href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(location.href.split('#')[0]);})();
+</script></body></html>
