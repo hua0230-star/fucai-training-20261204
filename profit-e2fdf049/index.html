@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高中業務部一年利潤轉正｜互動版 v3</title>
+<style>
+  :root{--navy:#1F4E78;--green:#2E8B57;--red:#C0392B;--amber:#F1C40F;--ink:#222;--muted:#5d6b7a;--line:#d5dde5;--bg:#f4f6f8;--card:#fff;}
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans CJK TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:15px;line-height:1.55;}
+  header{background:var(--navy);color:#fff;padding:18px 22px;}
+  header h1{margin:0;font-size:22px;}
+  header p{margin:4px 0 0;font-size:13px;opacity:.9;}
+  main{max-width:1440px;margin:0 auto;padding:16px;}
+  .conclusion{background:#fff;border-left:6px solid var(--navy);padding:14px 18px;border-radius:6px;font-size:17px;font-weight:600;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08);}
+  .conclusion small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:4px;}
+  .layout{display:grid;grid-template-columns:380px 1fr;gap:16px;align-items:start;}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
+  .panel h2,.block h2{margin:0 0 10px;font-size:17px;color:var(--navy);}
+  .ctl{display:grid;grid-template-columns:1fr 150px 78px;gap:6px 8px;align-items:center;padding:7px 0;border-bottom:1px dashed #e3e8ee;}
+  .ctl label{font-size:14px;}
+  .ctl .sub{display:block;font-size:11.5px;color:var(--muted);}
+  input[type=range]{width:100%;accent-color:var(--navy);}
+  input[type=number]{width:100%;padding:4px 6px;border:1px solid #b9c4cf;border-radius:4px;font-size:14px;text-align:right;}
+  .seg{display:flex;gap:6px;flex-wrap:wrap;}
+  .seg button{border:1px solid #b9c4cf;background:#fff;border-radius:4px;padding:4px 10px;font-size:13px;cursor:pointer;}
+  .seg button.on{background:var(--navy);color:#fff;border-color:var(--navy);}
+  .grp{margin-top:10px;}
+  .grp h3{margin:8px 0 2px;font-size:14px;color:#33475b;border-left:4px solid #9fb6cc;padding-left:6px;}
+  .reset{margin-top:12px;width:100%;padding:8px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:5px;cursor:pointer;font-size:14px;}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px;}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;}
+  .kpi .t{font-size:12.5px;color:var(--muted);}
+  .kpi .v{font-size:24px;font-weight:700;margin-top:2px;}
+  .pos{color:var(--green);} .neg{color:var(--red);}
+  .badge{display:inline-block;padding:2px 10px;border-radius:12px;font-size:14px;font-weight:700;color:#fff;}
+  .b-ok{background:var(--green);} .b-warn{background:#d68910;} .b-bad{background:var(--red);}
+  .block{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:16px;}
+  svg text{font-family:inherit;}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;}
+  th,td{border:1px solid var(--line);padding:5px 7px;text-align:right;}
+  th{background:#eaf0f6;color:#1d3b57;text-align:center;}
+  td.l,th.l{text-align:left;}
+  .tw{overflow-x:auto;}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .card{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden;display:flex;flex-direction:column;}
+  .card .hd{padding:8px 12px;color:#fff;font-weight:700;font-size:15.5px;}
+  .card .bd{padding:10px 12px;font-size:13.5px;}
+  .card .bd p{margin:3px 0;}
+  .card .lab{color:var(--muted);font-size:12px;}
+  .card .tgt{background:#f3f7fb;border-radius:5px;padding:6px 8px;margin-top:6px;}
+  .card .lev{margin-top:6px;font-weight:600;color:var(--navy);}
+  .hd-rev{background:#2E86AB;} .hd-cost{background:#C0772B;} .hd-prod{background:#6C5B9E;} .hd-oth{background:#7F8C8D;} .hd-team{background:#2E8B57;}
+  .tag{display:inline-block;font-size:11.5px;border:1px solid #aab6c2;border-radius:10px;padding:0 7px;margin-left:4px;color:#33475b;background:#fff;}
+  footer.src{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:13px;color:#33475b;}
+  footer.src h2{margin:0 0 8px;font-size:16px;color:var(--navy);}
+  footer.src ul{margin:4px 0 8px 18px;padding:0;}
+  @media (max-width:1100px){
+    .layout{grid-template-columns:1fr;}
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .kpis{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:600px){
+    .cards{grid-template-columns:1fr;}
+    .kpis{grid-template-columns:1fr 1fr;}
+    .ctl{grid-template-columns:1fr 1fr;}
+    .ctl label{grid-column:1 / span 2;}
+    header h1{font-size:19px;}
+    .conclusion{font-size:15.5px;}
+  }
+  .wf-s{display:block;} .wf-n{display:none;}
+  @media (max-width:600px){ .wf-s{display:none;} .wf-n{display:block;} }
+</style>
+</head>
+<body>
+<header>
+  <h1>高中業務部一年利潤轉正｜互動版 v3</h1>
+  <p>全國轉正版，仿北二區 KPA 4＋1 呈現。草稿，內部使用。單位：萬元（另有標示者除外）。</p>
+</header>
+<main>
+  <div class="conclusion" id="conclusion">計算中…</div>
+
+  <div class="layout">
+    <!-- 控制區 -->
+    <section class="panel" id="controls">
+      <h2>控制區</h2>
+
+      <div class="grp"><h3>生產印製（兩條線）</h3>
+        <div class="ctl"><label for="pf">印製費節省 %<span class="sub">基數：生產部＋紙張預算 7,994.7萬</span></label><input type="range" id="pf" min="0" max="15" step="0.5"><input type="number" id="pf_n" min="0" max="15" step="0.5"></div>
+        <div class="ctl"><label for="sr">廢書量減少 %<span class="sub">基數：p8 裁廢 374,500本</span></label><input type="range" id="sr" min="0" max="80" step="1"><input type="number" id="sr_n" min="0" max="80" step="1"></div>
+        <div class="ctl"><label for="uc">每本成本（元）<span class="sub">無資料；情境 20／30／40 元</span></label><input type="range" id="uc" min="0" max="60" step="1"><input type="number" id="uc_n" min="0" max="60" step="1"></div>
+      </div>
+
+      <div class="grp"><h3>業務費（不裁員、不降薪）</h3>
+        <div class="ctl"><label for="dy">代印收緊 %<span class="sub">全國代印總額 350萬（仕亨假設）</span></label><input type="range" id="dy" min="0" max="60" step="1"><input type="number" id="dy_n" min="0" max="60" step="1"></div>
+        <div class="ctl"><label for="yk">業補科費節省 %<span class="sub">業補＋科費可用 342.4萬</span></label><input type="range" id="yk" min="0" max="40" step="1"><input type="number" id="yk_n" min="0" max="40" step="1"></div>
+      </div>
+
+      <div class="grp"><h3>其他費用（跨部門需求）</h3>
+        <div class="ctl"><label for="ot">其他費用節省 %<span class="sub">軋差 8,220萬；非業務部可控</span></label><input type="range" id="ot" min="0" max="10" step="0.5"><input type="number" id="ot_n" min="0" max="10" step="0.5"></div>
+      </div>
+
+      <div class="grp"><h3>營收</h3>
+        <div class="ctl"><label for="gr">參考書成長 %<span class="sub">115參考書 4,703.7萬</span></label><input type="range" id="gr" min="0" max="25" step="0.5"><input type="number" id="gr_n" min="0" max="25" step="0.5"></div>
+        <div class="ctl"><label for="gt">教科書成長 %<span class="sub">115教科書 1.79億（推算）</span></label><input type="range" id="gt" min="0" max="10" step="0.5"><input type="number" id="gt_n" min="0" max="10" step="0.5"></div>
+      </div>
+
+      <div class="grp"><h3>口徑與達成率</h3>
+        <div class="ctl"><label for="vc">變動成本率 %<span class="sub">31.45% 或 37.74%，可自訂</span></label><input type="range" id="vc" min="0" max="60" step="0.01"><input type="number" id="vc_n" min="0" max="60" step="0.01"></div>
+        <div class="ctl" style="grid-template-columns:1fr;"><div class="seg" id="vcseg"><button data-v="31.45">31.45%</button><button data-v="37.74">37.74%</button></div></div>
+        <div class="ctl" style="grid-template-columns:1fr;"><label>虧損口徑</label><div class="seg" id="lossseg"><button data-v="1">−1,800萬</button><button data-v="2">−2,347萬</button></div></div>
+        <div class="ctl"><label for="ach">整體達成率 %<span class="sub">所有槓桿同時以同一比例達成</span></label><input type="range" id="ach" min="0" max="150" step="1"><input type="number" id="ach_n" min="0" max="150" step="1"></div>
+      </div>
+      <button class="reset" id="reset">回到 v3 推薦組合</button>
+    </section>
+
+    <!-- 右側 -->
+    <div>
+      <div class="kpis">
+        <div class="kpi"><div class="t">年度利潤（116年）</div><div class="v" id="k_profit">—</div><div class="t" id="k_loss">—</div></div>
+        <div class="kpi"><div class="t">是否達緩衝（300～500萬）</div><div class="v" id="k_buf" style="font-size:19px;">—</div></div>
+        <div class="kpi"><div class="t">損益兩平所需整體達成率</div><div class="v" id="k_be">—</div></div>
+        <div class="kpi"><div class="t">達緩衝下限300萬所需達成率</div><div class="v" id="k_be2">—</div></div>
+      </div>
+
+      <section class="block">
+        <h2>轉正瀑布圖</h2>
+        <div id="wf"></div>
+      </section>
+
+      <section class="block">
+        <h2>每項貢獻金額</h2>
+        <div class="tw"><table id="contrib"></table></div>
+      </section>
+
+      <section class="block">
+        <h2>六區均值：每區年、季、月要補多少</h2>
+        <div class="tw"><table id="regions"></table></div>
+        <p style="font-size:12.5px;color:var(--muted);margin:6px 0 0;">六區一律均分（均值假設）。「要補的缺口」＝虧損 ÷ 6；「已規劃淨改善」＝各槓桿合計淨額 ÷ 6；差額為正表示已超過缺口。季＝年÷4、月＝年÷12（季權重預設平均）。</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="block" style="margin-top:16px;">
+    <h2>全國轉正版 KPA 4＋1（目標值隨滑桿連動）</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <footer class="src">
+    <h2>口徑說明與資料出處</h2>
+    <ul>
+      <li><b>虧損口徑</b>：口徑一 −1,800萬＝仕亨給定（115年全年，含人事與總公司分攤）。口徑二 −2,347萬＝營收 2.26億 − 瑞楓 p7 總計BPM預算 2.4947億（推算）。</li>
+      <li><b>瑞楓 p2</b>：六區教科書本數、114／115參考書營業額（115合計 47,037,168）。</li>
+      <li><b>瑞楓 p6</b>：業補費 115可用 1,957,449、科費 1,466,999（合計約342萬）；113／114營收。</li>
+      <li><b>瑞楓 p7</b>：115預算與實支（至10月底）；115年全年營收約2.26億；生產部 38,679,573、紙張 41,267,127、數媒處 34,719,820、業務部BPM 47,135,504；變動成本率＝(紙張實支＋生產部實支)÷全年營收＝31.45%，年化（×12/10）＝37.74%。</li>
+      <li><b>瑞楓 p8</b>：172品項、749次初版，裁廢最少 374,500本。<b>p9、p10</b>：學用與教用印量與入庫差異；差異壓到5%以內可少印 5,590本（旁證，不併入計算）。</li>
+      <li><b>仕亨的假設</b>：全國代印總額 350萬；業務費不裁員、不降薪；生產拆成印製費、廢書量兩條線；其他3%為跨部門需求；參考書+10%、教科書+3%；緩衝300～500萬。</li>
+      <li><b>推算</b>：教科書營收＝2.26億−參考書；各項節省＝基數×比例×整體達成率；營收淨增收＝增收毛額×(1−變動成本率)；年度利潤＝起點＋各項貢獻。</li>
+      <li><b>廢書每本成本</b>：無法合理推估高中總印量（策略底稿_v1 的總印量2,249.9萬本是公司整體且有爭議），故以 20／30／40 元情境處理。</li>
+      <li><b>印製費基數不含數媒處</b>：印製費的手段（單價議價、合版、改印量級距）對應印刷與紙張；數媒處預算內容未拆給我們看。</li>
+    </ul>
+  </footer>
+</main>
+
+<script>
+(function(){
+  // ===== 固定資料（元） =====
+  var D = {
+    rev: 226000000,
+    loss1: -18000000,
+    loss2: 226000000 - 249466801,
+    pbase: 38679573 + 41267127,
+    scrap: 374500,
+    dy: 3500000,
+    yk: 1957449 + 1466999,
+    other: 244000000 - 114666520 - 47135504,
+    ref: 47037168,
+    text: 226000000 - 47037168,
+    refReg114: [7277984,9773481,9739018,7356070,5439389,4718219],
+    refReg115: [8722262,11351220,10030977,7284270,5348392,4300047],
+    names: ["北一","北二","桃竹","中","雲嘉南","南"]
+  };
+  var DEF = {pf:8, sr:50, uc:30, dy:30, yk:10, ot:3, gr:10, gt:3, vc:31.45, loss:1, ach:100};
+  var S = JSON.parse(JSON.stringify(DEF));
+
+  function $(id){return document.getElementById(id);}
+  function fmt(x,d){ if(d===undefined) d=1; var s = Math.abs(x).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d}); return (x<0?'−':'+') + s; }
+  function fmtPlain(x,d){ if(d===undefined) d=1; return x.toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d}); }
+  function cls(x){return x>=0?'pos':'neg';}
+
+  var keys = ["pf","sr","uc","dy","yk","ot","gr","gt","vc","ach"];
+  function bindPair(k){
+    var r=$(k), n=$(k+'_n');
+    r.addEventListener('input',function(){ S[k]=parseFloat(r.value)||0; n.value=S[k]; update(); });
+    n.addEventListener('input',function(){ var v=parseFloat(n.value); if(isNaN(v)) return; S[k]=v; r.value=v; update(); });
+  }
+  keys.forEach(bindPair);
+  function syncInputs(){
+    keys.forEach(function(k){ $(k).value=S[k]; $(k+'_n').value=S[k]; });
+    Array.prototype.forEach.call(document.querySelectorAll('#vcseg button'),function(b){ b.classList.toggle('on', Math.abs(parseFloat(b.dataset.v)-S.vc)<0.005); });
+    Array.prototype.forEach.call(document.querySelectorAll('#lossseg button'),function(b){ b.classList.toggle('on', parseInt(b.dataset.v)===S.loss); });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('#vcseg button'),function(b){ b.addEventListener('click',function(){ S.vc=parseFloat(b.dataset.v); syncInputs(); update(); }); });
+  Array.prototype.forEach.call(document.querySelectorAll('#lossseg button'),function(b){ b.addEventListener('click',function(){ S.loss=parseInt(b.dataset.v); syncInputs(); update(); }); });
+  $('reset').addEventListener('click',function(){ S=JSON.parse(JSON.stringify(DEF)); syncInputs(); update(); });
+
+  function calc(){
+    var a = S.ach/100, vc = S.vc/100;
+    var L = (S.loss===1? D.loss1 : D.loss2)/10000; // 萬
+    var items = [
+      {k:'dy', name:'代印收緊', v: D.dy*S.dy/100/10000*a, color:'#2E8B57'},
+      {k:'yk', name:'業補科費收緊', v: D.yk*S.yk/100/10000*a, color:'#2E8B57'},
+      {k:'pf', name:'印製費', v: D.pbase*S.pf/100/10000*a, color:'#6C5B9E'},
+      {k:'sr', name:'廢書量', v: D.scrap*S.uc*S.sr/100/10000*a, color:'#6C5B9E'},
+      {k:'ot', name:'其他費用', v: D.other*S.ot/100/10000*a, color:'#7FB3D5'},
+      {k:'gr', name:'參考書', v: D.ref*S.gr/100*(1-vc)/10000*a, color:'#2E86AB'},
+      {k:'gt', name:'教科書', v: D.text*S.gt/100*(1-vc)/10000*a, color:'#2E86AB'}
+    ];
+    var imp = items.reduce(function(s,i){return s+i.v;},0); // 100%整體達成率下的淨改善（萬）
+    // items already include ach; compute at 100% for break-even
+    var imp100 = imp / (a===0? 1 : a);
+    var profit = L + imp;
+    return {L:L, items:items, imp:imp, imp100:imp100, profit:profit, a:a};
+  }
+
+  function waterfall(c){
+    $('wf').innerHTML='<div class="wf-s">'+wfSvg(c,900,440,64,96,12.5,13,false)+'</div><div class="wf-n">'+wfSvg(c,400,470,50,104,11,12,true)+'</div>';
+  }
+  function wfSvg(c,W,H,padL,padB,fs,fl,narrow){
+    var padR = 12, padT = 34;
+    var steps = [{name:'115年利潤\n(起點)', v:c.L, type:'start'}].concat(c.items.map(function(i){return {name:i.name, v:i.v, type:'add', color:i.color};})).concat([{name:'116年利潤\n(終點)', v:c.profit, type:'end'}]);
+    var cum=0, pts=[];
+    steps.forEach(function(s,idx){
+      if(s.type==='start'){ pts.push({s:s, from:0, to:s.v}); cum=s.v; }
+      else if(s.type==='end'){ pts.push({s:s, from:0, to:s.v}); }
+      else { pts.push({s:s, from:cum, to:cum+s.v}); cum+=s.v; }
+    });
+    var vals=[0,300,500];
+    pts.forEach(function(p){ vals.push(p.from,p.to); });
+    var ymin=Math.min.apply(null,vals), ymax=Math.max.apply(null,vals);
+    var span=ymax-ymin; ymin-=span*0.08; ymax+=span*0.12;
+    var n=steps.length, iw=(W-padL-padR)/n, bw=iw*0.62;
+    function y(v){ return padT + (ymax-v)/(ymax-ymin)*(H-padT-padB); }
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="轉正瀑布圖" style="display:block;max-width:100%;height:auto;">';
+    // buffer band
+    svg+='<rect x="'+padL+'" y="'+y(500)+'" width="'+(W-padL-padR)+'" height="'+(y(300)-y(500))+'" fill="#F1C40F" fill-opacity="0.28"/>';
+    svg+='<text x="'+(padL+6)+'" y="'+(y(500)-5)+'" font-size="12" fill="#7D6608">黃帶＝緩衝目標 300～500萬</text>';
+    // gridlines
+    var ticks=[]; var step=500;
+    for(var t=Math.ceil(ymin/step)*step; t<=ymax; t+=step){ ticks.push(t); }
+    ticks.forEach(function(t){
+      svg+='<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="'+(t===0?'#333':'#e1e6eb')+'" stroke-width="'+(t===0?1.4:1)+'"/>';
+      svg+='<text x="'+(padL-6)+'" y="'+(y(t)+4)+'" font-size="12" text-anchor="end" fill="#555">'+t.toLocaleString('zh-TW')+'</text>';
+    });
+    pts.forEach(function(p,idx){
+      var x=padL+iw*idx+(iw-bw)/2;
+      var top=Math.min(y(p.from),y(p.to)), h=Math.abs(y(p.from)-y(p.to));
+      var col;
+      if(p.s.type==='start'){ col = p.s.v<0? '#C0392B':'#2E8B57'; }
+      else if(p.s.type==='end'){ col = p.s.v<0? '#C0392B':'#1F4E78'; }
+      else { col = p.s.v<0? '#C0392B' : p.s.color; }
+      if(h<1.5) h=1.5;
+      svg+='<rect x="'+x+'" y="'+top+'" width="'+bw+'" height="'+h+'" fill="'+col+'"/>';
+      if(idx>0 && p.s.type!=='end'){
+        var xc=padL+iw*idx;
+        svg+='<line x1="'+(xc-iw*0.19)+'" x2="'+(x)+'" y1="'+y(p.from)+'" y2="'+y(p.from)+'" stroke="#999" stroke-width="1"/>';
+      }
+      var label;
+      if(p.s.type==='start'){ label=(p.s.v<0?'−':'+')+fmtPlain(Math.abs(p.s.v),0); }
+      else if(p.s.type==='end'){ label=fmt(p.s.v,0); }
+      else { label=fmt(p.s.v,0); }
+      var ly;
+      if(p.s.type==='start'){ ly = Math.max(y(p.from),y(p.to)) + 16; if(p.s.v>=0) ly = top-6; }
+      else { ly = top - 6; }
+      svg+='<text x="'+(x+bw/2)+'" y="'+ly+'" font-size="'+fl+'" font-weight="700" text-anchor="middle" fill="#222">'+label+'</text>';
+      // x labels：旋轉 -35 度，避免互相重疊
+      var lx=x+bw/2, lyy=H-padB+18;
+      svg+='<text transform="rotate('+(narrow?-50:-35)+' '+lx+' '+lyy+')" x="'+lx+'" y="'+lyy+'" font-size="'+fs+'" text-anchor="end" fill="#333">'+p.s.name.replace('\n','')+'</text>';
+    });
+    svg+='<text x="14" y="'+(padT-12)+'" font-size="12" fill="#555">萬元</text>';
+    svg+='</svg>';
+    return svg;
+  }
+
+  function contribTable(c){
+    var h='<tr><th class="l">項目</th><th>貢獻（萬）</th><th>占淨改善</th></tr>';
+    c.items.forEach(function(i){
+      var pct = c.imp!==0 ? (i.v/c.imp*100) : 0;
+      h+='<tr><td class="l">'+i.name+'</td><td class="'+cls(i.v)+'">'+fmt(i.v)+'</td><td>'+fmtPlain(pct)+'%</td></tr>';
+    });
+    h+='<tr><td class="l"><b>淨改善合計</b></td><td class="'+cls(c.imp)+'"><b>'+fmt(c.imp)+'</b></td><td>100%</td></tr>';
+    h+='<tr><td class="l">起點：'+(S.loss===1?'口徑一 −1,800萬':'口徑二 −2,347萬')+'</td><td class="neg">'+fmt(c.L)+'</td><td></td></tr>';
+    h+='<tr><td class="l"><b>年度利潤</b></td><td class="'+cls(c.profit)+'"><b>'+fmt(c.profit)+'</b></td><td></td></tr>';
+    $('contrib').innerHTML=h;
+  }
+
+  function regionTable(c){
+    var gap = -c.L/6, imp6=c.imp/6, diff=c.profit/6;
+    var rows=[["要補的缺口（虧損 ÷ 6）",gap],["已規劃淨改善（÷ 6）",imp6],["差額（淨改善 − 缺口）＝每區年度利潤",diff]];
+    var h='<tr><th class="l">項目</th><th>每區每年（萬）</th><th>每區每季（萬）</th><th>每區每月（萬）</th></tr>';
+    rows.forEach(function(r){
+      h+='<tr><td class="l">'+r[0]+'</td><td>'+fmt(r[1])+'</td><td>'+fmt(r[1]/4)+'</td><td>'+fmt(r[1]/12)+'</td></tr>';
+    });
+    // 參考書各區（依114基數分配）
+    var tot114=D.refReg114.reduce(function(a,b){return a+b;},0);
+    h+='<tr><th class="l" colspan="4" style="background:#f3f7fb;">參考書 +'+fmtPlain(S.gr)+'%：各區應補增收（毛額，依114基數分配）</th></tr>';
+    h+='<tr><th class="l">區域</th><th>114參考書基數（萬）</th><th>應補增收（萬／年）</th><th>應補增收（萬／月）</th></tr>';
+    D.names.forEach(function(nm,i){
+      var add=D.ref*S.gr/100*(D.refReg114[i]/tot114)/10000*c.a;
+      h+='<tr><td class="l">'+nm+'</td><td>'+fmtPlain(D.refReg114[i]/10000)+'</td><td>'+fmt(add)+'</td><td>'+fmt(add/12)+'</td></tr>';
+    });
+    $('regions').innerHTML=h;
+  }
+
+  function cards(c){
+    var a=c.a;
+    var byKey={}; c.items.forEach(function(i){byKey[i.k]=i.v;});
+    // 守城試算：北二基準 250冊；教科書成長目標（含達成率）
+    var gtEff = S.gt*a, grEff=S.gr*a;
+    var need = 250*gtEff/100;
+    var dret = 2.0*a* (S.gt/3); // 參考：守城+2.0pt對應教科書+3%
+    var keep = 254*dret/100;
+    var addNew = Math.max(0, need-keep);
+    var tot114=D.refReg114.reduce(function(a,b){return a+b;},0);
+    var regTxt = D.names.map(function(nm,i){ return nm+' '+fmtPlain(D.ref*S.gr/100*(D.refReg114[i]/tot114)/10000*a)+'萬'; }).join('、');
+    var bizSave = byKey.dy+byKey.yk;
+    var prodSave = byKey.pf+byKey.sr;
+    var list = [
+      {hd:'hd-rev', t:'KPA 1｜守城續用 <span class="tag">營收面</span>', def:'把已經用南一的校科留住。', lead:'續用風險校科處理率', lag:'守城率（續用＋延用）；物理、化學守城率',
+       tgt:'守城率 63.4% → '+fmtPlain(63.4+dret)+'%（+' + fmtPlain(dret) + '個百分點）<br>對應教科書成長 +'+fmtPlain(gtEff)+'%', lev:'損益槓桿：教科書營收淨增收 '+fmt(byKey.gt)+'萬'},
+      {hd:'hd-rev', t:'KPA 2｜破口拓點 <span class="tag">營收面</span>', def:'打開沒用南一的校科。', lead:'未用南一校科破冰提案數', lag:'新選用校科冊數；全區佔有率',
+       tgt:'需多出 '+fmtPlain(need)+'冊（北二規模250冊×教科書成長）<br>守城貢獻 '+fmtPlain(keep)+'冊，新選用需增加 '+fmtPlain(addNew)+'冊', lev:'損益槓桿：教科書營收淨增收 '+fmt(byKey.gt)+'萬（與KPA 1合計）'},
+      {hd:'hd-rev', t:'KPA 3｜參考書經營 <span class="tag">營收面</span>', def:'靠業務自己的行銷能力把參考書做起來，把北二方法推到落後四區。', lead:'行銷SOP執行分數', lag:'參考書營業額成長率；偏科落差',
+       tgt:'全國參考書 +'+fmtPlain(grEff)+'%<br>各區應補（依114基數）：'+regTxt, lev:'損益槓桿：參考書淨增收 '+fmt(byKey.gr)+'萬'},
+      {hd:'hd-cost', t:'KPA 4｜投入效益 <span class="tag">費用面</span>', def:'管代印、業補、科費：投入前效益提報，沒有先附目標校科和預期本數的申請就不核准。不裁員、不降薪。', lead:'投入前效益提報率', lag:'花費占業績比',
+       tgt:'代印收緊 '+fmtPlain(S.dy*a)+'%（全國代印350萬）<br>業補、科費收緊 '+fmtPlain(S.yk*a)+'%', lev:'損益槓桿：業務費節省 '+fmt(bizSave)+'萬'},
+      {hd:'hd-prod', t:'生產印製 <span class="tag">新增</span>', def:'兩條線：(一)印製費＝單價議價、合版、改印量級距；(二)廢書量＝印量對準需求、減少裁廢。', lead:'印量與入庫差異占比（p9、p10）', lag:'裁廢本數（p8）',
+       tgt:'(一)印製費節省 '+fmtPlain(S.pf*a)+'%<br>(二)廢書量減少 '+fmtPlain(S.sr*a)+'%，每本 '+fmtPlain(S.uc,0)+' 元', lev:'損益槓桿：生產兩條線節省 '+fmt(prodSave)+'萬（印製費 '+fmt(byKey.pf)+'、廢書 '+fmt(byKey.sr)+'）'},
+      {hd:'hd-oth', t:'其他費用 <span class="tag">跨部門需求</span>', def:'請公司把編輯部、發行部的預算收緊。', lead:'—', lag:'執行率 vs 時間進度（編輯部81.42%、發行部69.29%，時間進度83.3%）',
+       tgt:'其他費用節省 '+fmtPlain(S.ot*a)+'%', lev:'損益槓桿：其他節省 '+fmt(byKey.ot)+'萬（非業務部可控）'},
+      {hd:'hd-team', t:'＋1｜團隊機制與人才', def:'讓團隊不靠主管一人也能運轉，並把人留住。', lead:'回報樣版準時完成率', lag:'人員留任率',
+       tgt:'不降薪、不裁員；人力只做「自然離退不補」（不列金額，列為風險與備案）', lev:'損益槓桿：無直接金額；影響 KPA 1～3 的執行'}
+    ];
+    $('cards').innerHTML = list.map(function(x){
+      return '<div class="card"><div class="hd '+x.hd+'">'+x.t+'</div><div class="bd">'+
+        '<p><span class="lab">定義：</span>'+x.def+'</p>'+
+        '<p><span class="lab">領先 KPI：</span>'+x.lead+'</p>'+
+        '<p><span class="lab">落後 KPI：</span>'+x.lag+'</p>'+
+        '<div class="tgt"><span class="lab">目標值：</span><br>'+x.tgt+'</div>'+
+        '<div class="lev">'+x.lev+'</div></div></div>';
+    }).join('');
+  }
+
+  function status(p){
+    if(p<0) return {t:'未轉正', c:'b-bad'};
+    if(p<300) return {t:'已轉正，但低於緩衝下限', c:'b-warn'};
+    if(p<=500) return {t:'達緩衝（300～500萬）', c:'b-ok'};
+    return {t:'超過緩衝上限500萬', c:'b-ok'};
+  }
+
+  function update(){
+    var c=calc();
+    var st=status(c.profit);
+    var lossName = S.loss===1?'口徑一 −1,800萬':'口徑二 −2,347萬';
+    var be = c.imp100>0 ? (-c.L)/c.imp100*100 : NaN;
+    var be2 = c.imp100>0 ? (-c.L+300)/c.imp100*100 : NaN;
+    $('k_profit').textContent=fmt(c.profit)+' 萬'; $('k_profit').className='v '+cls(c.profit);
+    $('k_loss').textContent='起點：'+lossName+'｜變動成本率 '+fmtPlain(S.vc,2)+'%｜整體達成率 '+fmtPlain(S.ach,0)+'%';
+    $('k_buf').innerHTML='<span class="badge '+st.c+'">'+st.t+'</span>';
+    $('k_be').textContent = isFinite(be)? fmtPlain(be)+'%' : '—';
+    $('k_be2').textContent = isFinite(be2)? fmtPlain(be2)+'%' : '—';
+    // 結論
+    var txt = lossName+'：照目前設定（整體達成率 '+fmtPlain(S.ach,0)+'%），116年利潤 '+fmt(c.profit)+'萬，'+st.t+'。';
+    if(isFinite(be)) txt += ' 損益兩平需要所有槓桿整體達成 '+fmtPlain(be)+'%';
+    if(isFinite(be2)) txt += '；要有300萬緩衝需要 '+fmtPlain(be2)+'%';
+    txt += '。';
+    $('conclusion').innerHTML = txt + '<small>推薦組合（預設）：印製費8%、廢書每本30元×減少50%、代印收緊30%、業補科費收10%、其他3%（跨部門）、參考書+10%、教科書+3%、變動成本率31.45%、口徑一。</small>';
+    waterfall(c); contribTable(c); regionTable(c); cards(c);
+  }
+  syncInputs(); update();
+  window.__calc = calc; // 供測試
+})();
+</script>
+</body>
+</html>
