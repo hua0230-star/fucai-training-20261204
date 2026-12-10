@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>高中業務部一年利潤轉正｜互動版 v3</title>
+<meta name="robots" content="noindex,nofollow">
+<title>高中業務部一年利潤轉正｜互動版 v4</title>
 <style>
   :root{--navy:#1F4E78;--green:#2E8B57;--red:#C0392B;--amber:#F1C40F;--ink:#222;--muted:#5d6b7a;--line:#d5dde5;--bg:#f4f6f8;--card:#fff;}
   *{box-sizing:border-box;}
@@ -75,7 +75,7 @@
 </head>
 <body>
 <header>
-  <h1>高中業務部一年利潤轉正｜互動版 v3</h1>
+  <h1>高中業務部一年利潤轉正｜互動版 v4</h1>
   <p>全國轉正版，仿北二區 KPA 4＋1 呈現。草稿，內部使用。單位：萬元（另有標示者除外）。</p>
 </header>
 <main>
@@ -106,13 +106,12 @@
         <div class="ctl"><label for="gt">教科書成長 %<span class="sub">115教科書 1.79億（推算）</span></label><input type="range" id="gt" min="0" max="10" step="0.5"><input type="number" id="gt_n" min="0" max="10" step="0.5"></div>
       </div>
 
-      <div class="grp"><h3>口徑與達成率</h3>
+      <div class="grp"><h3>變動成本率與達成率</h3>
         <div class="ctl"><label for="vc">變動成本率 %<span class="sub">31.45% 或 37.74%，可自訂</span></label><input type="range" id="vc" min="0" max="60" step="0.01"><input type="number" id="vc_n" min="0" max="60" step="0.01"></div>
         <div class="ctl" style="grid-template-columns:1fr;"><div class="seg" id="vcseg"><button data-v="31.45">31.45%</button><button data-v="37.74">37.74%</button></div></div>
-        <div class="ctl" style="grid-template-columns:1fr;"><label>虧損口徑</label><div class="seg" id="lossseg"><button data-v="1">−1,800萬</button><button data-v="2">−2,347萬</button></div></div>
         <div class="ctl"><label for="ach">整體達成率 %<span class="sub">所有槓桿同時以同一比例達成</span></label><input type="range" id="ach" min="0" max="150" step="1"><input type="number" id="ach_n" min="0" max="150" step="1"></div>
       </div>
-      <button class="reset" id="reset">回到 v3 推薦組合</button>
+      <button class="reset" id="reset">回到推薦組合</button>
     </section>
 
     <!-- 右側 -->
@@ -150,7 +149,7 @@
   <footer class="src">
     <h2>口徑說明與資料出處</h2>
     <ul>
-      <li><b>虧損口徑</b>：口徑一 −1,800萬＝仕亨給定（115年全年，含人事與總公司分攤）。口徑二 −2,347萬＝營收 2.26億 − 瑞楓 p7 總計BPM預算 2.4947億（推算）。</li>
+      <li><b>虧損口徑</b>：缺口 −1,800萬＝仕亨給定（115年全年，含人事與總公司分攤）。</li>
       <li><b>瑞楓 p2</b>：六區教科書本數、114／115參考書營業額（115合計 47,037,168）。</li>
       <li><b>瑞楓 p6</b>：業補費 115可用 1,957,449、科費 1,466,999（合計約342萬）；113／114營收。</li>
       <li><b>瑞楓 p7</b>：115預算與實支（至10月底）；115年全年營收約2.26億；生產部 38,679,573、紙張 41,267,127、數媒處 34,719,820、業務部BPM 47,135,504；變動成本率＝(紙張實支＋生產部實支)÷全年營收＝31.45%，年化（×12/10）＝37.74%。</li>
@@ -168,8 +167,7 @@
   // ===== 固定資料（元） =====
   var D = {
     rev: 226000000,
-    loss1: -18000000,
-    loss2: 226000000 - 249466801,
+    loss: -18000000,
     pbase: 38679573 + 41267127,
     scrap: 374500,
     dy: 3500000,
@@ -181,7 +179,7 @@
     refReg115: [8722262,11351220,10030977,7284270,5348392,4300047],
     names: ["北一","北二","桃竹","中","雲嘉南","南"]
   };
-  var DEF = {pf:8, sr:50, uc:30, dy:30, yk:10, ot:3, gr:10, gt:3, vc:31.45, loss:1, ach:100};
+  var DEF = {pf:8, sr:50, uc:40, dy:10, yk:10, ot:3, gr:10, gt:3, vc:31.45, ach:100};
   var S = JSON.parse(JSON.stringify(DEF));
 
   function $(id){return document.getElementById(id);}
@@ -199,15 +197,13 @@
   function syncInputs(){
     keys.forEach(function(k){ $(k).value=S[k]; $(k+'_n').value=S[k]; });
     Array.prototype.forEach.call(document.querySelectorAll('#vcseg button'),function(b){ b.classList.toggle('on', Math.abs(parseFloat(b.dataset.v)-S.vc)<0.005); });
-    Array.prototype.forEach.call(document.querySelectorAll('#lossseg button'),function(b){ b.classList.toggle('on', parseInt(b.dataset.v)===S.loss); });
   }
   Array.prototype.forEach.call(document.querySelectorAll('#vcseg button'),function(b){ b.addEventListener('click',function(){ S.vc=parseFloat(b.dataset.v); syncInputs(); update(); }); });
-  Array.prototype.forEach.call(document.querySelectorAll('#lossseg button'),function(b){ b.addEventListener('click',function(){ S.loss=parseInt(b.dataset.v); syncInputs(); update(); }); });
   $('reset').addEventListener('click',function(){ S=JSON.parse(JSON.stringify(DEF)); syncInputs(); update(); });
 
   function calc(){
     var a = S.ach/100, vc = S.vc/100;
-    var L = (S.loss===1? D.loss1 : D.loss2)/10000; // 萬
+    var L = D.loss/10000; // 萬，缺口 −1,800萬
     var items = [
       {k:'dy', name:'代印收緊', v: D.dy*S.dy/100/10000*a, color:'#2E8B57'},
       {k:'yk', name:'業補科費收緊', v: D.yk*S.yk/100/10000*a, color:'#2E8B57'},
@@ -290,7 +286,7 @@
       h+='<tr><td class="l">'+i.name+'</td><td class="'+cls(i.v)+'">'+fmt(i.v)+'</td><td>'+fmtPlain(pct)+'%</td></tr>';
     });
     h+='<tr><td class="l"><b>淨改善合計</b></td><td class="'+cls(c.imp)+'"><b>'+fmt(c.imp)+'</b></td><td>100%</td></tr>';
-    h+='<tr><td class="l">起點：'+(S.loss===1?'口徑一 −1,800萬':'口徑二 −2,347萬')+'</td><td class="neg">'+fmt(c.L)+'</td><td></td></tr>';
+    h+='<tr><td class="l">起點：缺口 −1,800萬</td><td class="neg">'+fmt(c.L)+'</td><td></td></tr>';
     h+='<tr><td class="l"><b>年度利潤</b></td><td class="'+cls(c.profit)+'"><b>'+fmt(c.profit)+'</b></td><td></td></tr>';
     $('contrib').innerHTML=h;
   }
@@ -362,20 +358,19 @@
   function update(){
     var c=calc();
     var st=status(c.profit);
-    var lossName = S.loss===1?'口徑一 −1,800萬':'口徑二 −2,347萬';
     var be = c.imp100>0 ? (-c.L)/c.imp100*100 : NaN;
     var be2 = c.imp100>0 ? (-c.L+300)/c.imp100*100 : NaN;
     $('k_profit').textContent=fmt(c.profit)+' 萬'; $('k_profit').className='v '+cls(c.profit);
-    $('k_loss').textContent='起點：'+lossName+'｜變動成本率 '+fmtPlain(S.vc,2)+'%｜整體達成率 '+fmtPlain(S.ach,0)+'%';
+    $('k_loss').textContent='起點：缺口 −1,800萬｜變動成本率 '+fmtPlain(S.vc,2)+'%｜整體達成率 '+fmtPlain(S.ach,0)+'%';
     $('k_buf').innerHTML='<span class="badge '+st.c+'">'+st.t+'</span>';
     $('k_be').textContent = isFinite(be)? fmtPlain(be)+'%' : '—';
     $('k_be2').textContent = isFinite(be2)? fmtPlain(be2)+'%' : '—';
     // 結論
-    var txt = lossName+'：照目前設定（整體達成率 '+fmtPlain(S.ach,0)+'%），116年利潤 '+fmt(c.profit)+'萬，'+st.t+'。';
+    var txt = '缺口 −1,800萬：照目前設定（整體達成率 '+fmtPlain(S.ach,0)+'%），116年利潤 '+fmt(c.profit)+'萬，'+st.t+'。';
     if(isFinite(be)) txt += ' 損益兩平需要所有槓桿整體達成 '+fmtPlain(be)+'%';
     if(isFinite(be2)) txt += '；要有300萬緩衝需要 '+fmtPlain(be2)+'%';
     txt += '。';
-    $('conclusion').innerHTML = txt + '<small>推薦組合（預設）：印製費8%、廢書每本30元×減少50%、代印收緊30%、業補科費收10%、其他3%（跨部門）、參考書+10%、教科書+3%、變動成本率31.45%、口徑一。</small>';
+    $('conclusion').innerHTML = txt + '<small>推薦組合（預設）：印製費8%、廢書每本40元×減少50%、代印收緊10%、業補科費收10%、其他3%（跨部門）、參考書+10%、教科書+3%、變動成本率31.45%、缺口 −1,800萬。</small>';
     waterfall(c); contribTable(c); regionTable(c); cards(c);
   }
   syncInputs(); update();
