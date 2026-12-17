@@ -117,7 +117,7 @@
     pbase: 38679573 + 41267127,
     scrap: 374500,
     dy: 3500000,
-    yk: 800000 + 1466999, // 業補費依仕亨修正為 80萬；科費 1,466,999
+    yk: 800000, // 業補費＋科費合計 80萬（仕亨 12/17 決定）
     ed: 74000000,  // 編輯部總金額（仕亨提供）
     is: 8000000,   // 發行（仕亨提供）
     ref: 47037168,
@@ -126,7 +126,7 @@
     refReg115: [8722262,11351220,10030977,7284270,5348392,4300047],
     names: ["北一","北二","桃竹","中","雲嘉南","南"]
   };
-  var DEF = {gr:10, gt:3, dy:10, yk:10, pf:8, sr:50, uc:40, ed:3, is:3, vc:31.45, ach:100};
+  var DEF = {gr:10, gt:3, dy:10, yk:10, pf:8, sr:50, uc:40, ed:3, is:3, ach:100};
   var S = JSON.parse(JSON.stringify(DEF));
 
   function $(id){return document.getElementById(id);}
@@ -136,13 +136,11 @@
   function fmtPlain(x,d){ return rnd(x).toLocaleString('zh-TW'); }
   function cls(x){return x>=0?'pos':'neg';}
 
-  var keys = ["gr","gt","dy","yk","pf","sr","uc","ed","is","vc","ach"];
-  // 變動成本率：使用者沒動過時，內部保留預設精確值，輸入框只顯示整數
-  var vcTouched=false;
+  var keys = ["gr","gt","dy","yk","pf","sr","uc","ed","is","ach"];
   // 網址參數：讓六區均值子頁沿用主頁目前設定
   function readParams(){
     var q=new URLSearchParams(location.search);
-    keys.forEach(function(k){ if(q.has(k)){ var v=parseFloat(q.get(k)); if(!isNaN(v)){ S[k]=v; if(k==='vc') vcTouched=true; } } });
+    keys.forEach(function(k){ if(q.has(k)){ var v=parseFloat(q.get(k)); if(!isNaN(v)){ S[k]=v; } } });
   }
   function paramString(){
     return '?'+keys.map(function(k){return k+'='+S[k];}).join('&');
@@ -150,12 +148,12 @@
   readParams();
 
   function calc(){
-    var a = S.ach/100, vc = S.vc/100;
+    var a = S.ach/100;
     var L = D.loss/10000; // 萬，缺口 -1,800萬
     // 順序：營收、業務費、生產印製、跨部門費用
     var items = [
-      {k:'gr', g:'營收', name:'參考書', v: D.ref*S.gr/100*(1-vc)/10000*a, color:'#2E86AB'},
-      {k:'gt', g:'營收', name:'教科書', v: D.text*S.gt/100*(1-vc)/10000*a, color:'#2E86AB'},
+      {k:'gr', g:'營收', name:'參考書', v: D.ref*S.gr/100/10000*a, color:'#2E86AB'},
+      {k:'gt', g:'營收', name:'教科書', v: D.text*S.gt/100/10000*a, color:'#2E86AB'},
       {k:'dy', g:'業務費', name:'代印收緊', v: D.dy*S.dy/100/10000*a, color:'#C0772B'},
       {k:'yk', g:'業務費', name:'業補科費收緊', v: D.yk*S.yk/100/10000*a, color:'#C0772B'},
       {k:'pf', g:'生產印製', name:'印製費', v: D.pbase*S.pf/100/10000*a, color:'#6C5B9E'},
@@ -189,7 +187,7 @@
   }
   var c=calc();
   $('summary').innerHTML='<div class="crow"><span>淨改善合計 <b class="'+cls(c.imp)+'">'+fmt(c.imp)+' 萬</b></span><span>115年現況 <b class="neg">-1,800萬</b></span><span>116年利潤（模型試算） <b class="'+cls(c.profit)+'">'+fmt(c.profit)+' 萬</b></span></div>'+
-    '<div class="cline">整體達成率 '+fmtPlain(S.ach)+'%｜變動成本率 '+fmtPlain(S.vc)+'%</div>';
+    '<div class="cline">整體達成率 '+fmtPlain(S.ach)+'%</div>';
   $('back').href='./index.html'+paramString();
   regionTable(c);
   window.__calc = calc;
