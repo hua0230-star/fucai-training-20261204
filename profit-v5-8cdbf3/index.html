@@ -113,19 +113,16 @@
       </div>
 
       <div class="grp"><h3>業務費</h3>
-        <div class="ctl"><label for="dy">代印收緊 %<span class="sub">全國代印總額 350萬（仕亨假設）</span></label><input type="range" id="dy" min="0" max="60" step="1"><input type="number" id="dy_n" min="0" max="60" step="1"></div>
-        <div class="ctl"><label for="yk">業補科費節省 %<span class="sub">業補費＋科費合計 80萬</span></label><input type="range" id="yk" min="0" max="40" step="1"><input type="number" id="yk_n" min="0" max="40" step="1"></div>
+        <div class="ctl"><label for="bz">業務費節省 %<span class="sub">客製＋科費＋業補合計 430萬（客製 350萬＋科費、業補 80萬）</span></label><input type="range" id="bz" min="0" max="60" step="1"><input type="number" id="bz_n" min="0" max="60" step="1"></div>
       </div>
 
       <div class="grp"><h3>生產印製（兩條線）</h3>
         <div class="ctl"><label for="pf">印製費節省 %<span class="sub">基數：生產部＋紙張預算 7,995萬</span></label><input type="range" id="pf" min="0" max="15" step="1"><input type="number" id="pf_n" min="0" max="15" step="1"></div>
-        <div class="ctl"><label for="sr">廢書量減少 %<span class="sub">基數：p8 裁廢 374,500本</span></label><input type="range" id="sr" min="0" max="80" step="1"><input type="number" id="sr_n" min="0" max="80" step="1"></div>
-        <div class="ctl"><label for="uc">每本成本（元）<span class="sub">定案每本 40 元；情境 20／30／40 元</span></label><input type="range" id="uc" min="0" max="60" step="1"><input type="number" id="uc_n" min="0" max="60" step="1"></div>
+        <div class="ctl"><label for="sr">廢書量減少 %<span class="sub">基數：p8 裁廢 374,500本；每本固定 60 元</span></label><input type="range" id="sr" min="0" max="80" step="1"><input type="number" id="sr_n" min="0" max="80" step="1"></div>
       </div>
 
-      <div class="grp"><h3>跨部門費用（編輯＋發行等）</h3>
-        <div class="ctl"><label for="ed">編輯部費用節省 %<span class="sub">編輯部總金額 7,400萬；非業務部可控</span></label><input type="range" id="ed" min="0" max="10" step="1"><input type="number" id="ed_n" min="0" max="10" step="1"></div>
-        <div class="ctl"><label for="is">發行費用節省 %<span class="sub">發行 800萬；非業務部可控</span></label><input type="range" id="is" min="0" max="10" step="1"><input type="number" id="is_n" min="0" max="10" step="1"></div>
+      <div class="grp"><h3>跨部門費用</h3>
+        <div class="ctl"><label for="xd">跨部門費用節省 %<span class="sub">基數 8,200萬；非業務部可控</span></label><input type="range" id="xd" min="0" max="10" step="1"><input type="number" id="xd_n" min="0" max="10" step="1"></div>
       </div>
 
       <div class="grp"><h3>整體達成率</h3>
@@ -167,12 +164,12 @@
     <ul>
       <li><b>缺口</b>：-1,800萬＝仕亨給定（115年全年，含人事與總公司分攤）。</li>
       <li><b>瑞楓 p2</b>：六區教科書本數、114／115參考書營業額（115合計 47,037,168）。</li>
-      <li><b>瑞楓 p6</b>：業補費＋科費合計依仕亨修正為 80萬；113／114營收。</li>
+      <li><b>瑞楓 p6</b>：科費＋業補合計依仕亨修正為 80萬；113／114營收。</li>
       <li><b>瑞楓 p7</b>：115預算與實支（至10月底）；115年全年營收約22,600萬；生產部 38,679,573、紙張 41,267,127、數媒處 34,719,820、業務部BPM 47,135,504。</li>
       <li><b>瑞楓 p8</b>：172品項、749次初版，裁廢最少 374,500本。<b>p9、p10</b>：學用與教用印量與入庫差異；差異壓到5%以內可少印 5,590本（旁證，不併入計算）。</li>
-      <li><b>仕亨的假設</b>：全國代印總額 350萬；生產拆成印製費、廢書量兩條線；跨部門費用＝編輯部總金額 7,400萬＋發行 800萬（仕亨提供），各以節省 3% 為預設；參考書+10%、教科書+3%；緩衝300～500萬。</li>
+      <li><b>仕亨的假設</b>：業務費整合成一項（客製＋科費＋業補），基數＝客製 350萬＋科費、業補 80萬＝430萬，預設節省 10%；生產拆成印製費、廢書量兩條線；跨部門費用合成一項，基數 8,200萬，預設節省 3%；參考書+10%、教科書+3%；緩衝300～500萬。</li>
       <li><b>推算</b>：教科書營收＝22,600萬-參考書；各項節省＝基數×比例×整體達成率；營收增收全額計入利潤；年度利潤＝起點＋各項貢獻。</li>
-      <li><b>廢書每本成本</b>：定案每本 40 元；頁面上可改為 20／30 元等情境比較。</li>
+      <li><b>廢書每本成本</b>：固定每本 60 元（仕亨 12/17）。</li>
       <li><b>印製費基數不含數媒處</b>：印製費的手段（單價議價、合版、改印量級距）對應印刷與紙張；數媒處預算內容未拆給我們看。</li>
     </ul>
   </footer>
@@ -186,17 +183,16 @@
     loss: -18000000,
     pbase: 38679573 + 41267127,
     scrap: 374500,
-    dy: 3500000,
-    yk: 800000, // 業補費＋科費合計 80萬（仕亨 12/17 決定）
-    ed: 74000000,  // 編輯部總金額（仕亨提供）
-    is: 8000000,   // 發行（仕亨提供）
+    biz: 3500000 + 800000, // 業務費＝客製 350萬＋科費＋業補 80萬
+    uc: 60,        // 廢書每本成本固定 60 元（仕亨 12/17）
+    cross: 82000000, // 跨部門費用基數 8,200萬（仕亨 12/17）
     ref: 47037168,
     text: 226000000 - 47037168,
     refReg114: [7277984,9773481,9739018,7356070,5439389,4718219],
     refReg115: [8722262,11351220,10030977,7284270,5348392,4300047],
     names: ["北一","北二","桃竹","中","雲嘉南","南"]
   };
-  var DEF = {gr:10, gt:3, dy:10, yk:10, pf:8, sr:50, uc:40, ed:3, is:3, ach:100};
+  var DEF = {gr:10, gt:3, bz:10, pf:8, sr:50, xd:3, ach:100};
   var S = JSON.parse(JSON.stringify(DEF));
 
   function $(id){return document.getElementById(id);}
@@ -206,7 +202,7 @@
   function fmtPlain(x,d){ return rnd(x).toLocaleString('zh-TW'); }
   function cls(x){return x>=0?'pos':'neg';}
 
-  var keys = ["gr","gt","dy","yk","pf","sr","uc","ed","is","ach"];
+  var keys = ["gr","gt","bz","pf","sr","xd","ach"];
   function bindPair(k){
     var r=$(k), n=$(k+'_n');
     r.addEventListener('input',function(){ S[k]=parseFloat(r.value)||0; n.value=S[k]; update(); });
@@ -234,12 +230,10 @@
     var items = [
       {k:'gr', g:'營收', name:'參考書', v: D.ref*S.gr/100/10000*a, color:'#2E86AB'},
       {k:'gt', g:'營收', name:'教科書', v: D.text*S.gt/100/10000*a, color:'#2E86AB'},
-      {k:'dy', g:'業務費', name:'代印收緊', v: D.dy*S.dy/100/10000*a, color:'#C0772B'},
-      {k:'yk', g:'業務費', name:'業補科費收緊', v: D.yk*S.yk/100/10000*a, color:'#C0772B'},
+      {k:'bz', g:'業務費', name:'業務費', v: D.biz*S.bz/100/10000*a, color:'#C0772B'},
       {k:'pf', g:'生產印製', name:'印製費', v: D.pbase*S.pf/100/10000*a, color:'#6C5B9E'},
-      {k:'sr', g:'生產印製', name:'廢書量', v: D.scrap*S.uc*S.sr/100/10000*a, color:'#6C5B9E'},
-      {k:'ed', g:'跨部門費用', name:'編輯部', v: D.ed*S.ed/100/10000*a, color:'#7F8C8D'},
-      {k:'is', g:'跨部門費用', name:'發行', v: D.is*S.is/100/10000*a, color:'#7F8C8D'}
+      {k:'sr', g:'生產印製', name:'廢書量', v: D.scrap*D.uc*S.sr/100/10000*a, color:'#6C5B9E'},
+      {k:'xd', g:'跨部門費用', name:'跨部門費用', v: D.cross*S.xd/100/10000*a, color:'#7F8C8D'}
     ];
     var imp = items.reduce(function(s,i){return s+i.v;},0); // 100%整體達成率下的淨改善（萬）
     // items already include ach; compute at 100% for break-even
@@ -253,7 +247,7 @@
   }
   function wfSvg(c,W,H,padL,padB,fs,fl,narrow){
     var padR = 12, padT = 34;
-    var steps = [{name:'115年利潤\n(起點)', v:c.L, type:'start'}].concat(c.items.map(function(i){return {name:i.g+'\n'+i.name, v:i.v, type:'add', color:i.color};})).concat([{name:'116年利潤\n(終點)', v:c.profit, type:'end'}]);
+    var steps = [{name:'115年利潤\n(起點)', v:c.L, type:'start'}].concat(c.items.map(function(i){return {name:i.g===i.name? i.g : i.g+'\n'+i.name, v:i.v, type:'add', color:i.color};})).concat([{name:'116年利潤\n(終點)', v:c.profit, type:'end'}]);
     var cum=0, pts=[];
     steps.forEach(function(s,idx){
       if(s.type==='start'){ pts.push({s:s, from:0, to:s.v}); cum=s.v; }
@@ -317,6 +311,10 @@
     });
     function pct(v){ return c.imp!==0 ? fmtPlain(v/c.imp*100)+'%' : '0%'; }
     groups.forEach(function(g){
+      if(g.items.length===1){
+        h+='<tr><td class="l grp">'+g.g+'</td><td class="l"></td><td class="'+cls(g.v)+'">'+fmt(g.v)+'</td><td>'+pct(g.v)+'</td></tr>';
+        return;
+      }
       g.items.forEach(function(i,idx){
         h+='<tr>';
         if(idx===0) h+='<td class="l grp" rowspan="'+(g.items.length+1)+'">'+g.g+'</td>';
@@ -340,9 +338,9 @@
     var addNew = Math.max(0, need-keep);
     var tot114=D.refReg114.reduce(function(a,b){return a+b;},0);
     var regTxt = D.names.map(function(nm,i){ return nm+' '+fmtPlain(D.ref*S.gr/100*(D.refReg114[i]/tot114)/10000*a)+'萬'; }).join('、');
-    var bizSave = byKey.dy+byKey.yk;
+    var bizSave = byKey.bz;
     var prodSave = byKey.pf+byKey.sr;
-    var crossSave = byKey.ed+byKey.is;
+    var crossSave = byKey.xd;
     var list = [
       {t:'KPA 1<br>守城續用', tag:'營收面', def:'把已經用南一的校科留住。', lead:'續用風險校科處理率', lag:'守城率（續用＋延用）',
        tgt:'守城率 63% → '+fmtPlain(63.4+dret)+'%（+'+fmtPlain(dret)+' 個百分點）<br>對應教科書成長 +'+fmtPlain(gtEff)+'%', lev:'教科書營收增收 '+fmt(byKey.gt)+'萬'},
@@ -350,12 +348,12 @@
        tgt:'需多出 '+fmtPlain(need)+' 冊（北二規模 250 冊×教科書成長）<br>守城貢獻 '+fmtPlain(keep)+' 冊，新選用需增加 '+fmtPlain(addNew)+' 冊', lev:'教科書營收增收 '+fmt(byKey.gt)+'萬（與 KPA 1 合計）'},
       {t:'KPA 3<br>參考書經營', tag:'營收面', def:'靠業務自己的行銷能力把參考書做起來，把北二方法推到落後四區。', lead:'行銷SOP執行分數', lag:'參考書營業額成長率；偏科落差',
        tgt:'全國參考書 +'+fmtPlain(grEff)+'%<br>各區應補（依114基數）：'+regTxt, lev:'參考書增收 '+fmt(byKey.gr)+'萬'},
-      {t:'KPA 4<br>投入效益', tag:'費用面', def:'管代印、業補、科費：投入前效益提報，沒有先附目標校科和預期本數的申請就不核准。', lead:'投入前效益提報率', lag:'花費占業績比',
-       tgt:'代印收緊 '+fmtPlain(S.dy*a)+'%（全國代印 350萬）<br>業補、科費收緊 '+fmtPlain(S.yk*a)+'%', lev:'業務費節省 '+fmt(bizSave)+'萬'},
+      {t:'KPA 4<br>投入效益', tag:'費用面', def:'管客製、業補、科費：投入前效益提報，沒有先附目標校科和預期本數的申請就不核准。', lead:'投入前效益提報率', lag:'花費占業績比',
+       tgt:'業務費（客製＋科費＋業補）節省 '+fmtPlain(S.bz*a)+'%<br>基數 430萬', lev:'業務費節省 '+fmt(bizSave)+'萬'},
       {t:'KPA 5<br>生產印製', tag:'兩條線', def:'(一)印製費＝單價議價、合版、改印量級距；(二)廢書量＝印量對準需求、減少裁廢。', lead:'印量與入庫差異占比（p9、p10）', lag:'裁廢本數（p8）',
-       tgt:'(一)印製費節省 '+fmtPlain(S.pf*a)+'%<br>(二)廢書量減少 '+fmtPlain(S.sr*a)+'%，每本 '+fmtPlain(S.uc)+' 元', lev:'生產兩條線節省 '+fmt(prodSave)+'萬（印製費 '+fmt(byKey.pf)+'、廢書 '+fmt(byKey.sr)+'）'},
-      {t:'KPA 6<br>跨部門費用', tag:'編輯＋發行', def:'請公司把編輯部、發行部的預算收緊。', lead:'—', lag:'執行率 vs 時間進度（編輯部 81%、發行部 69%，時間進度 83%）',
-       tgt:'編輯部費用節省 '+fmtPlain(S.ed*a)+'%（總金額 7,400萬）<br>發行費用節省 '+fmtPlain(S.is*a)+'%（800萬）', lev:'跨部門費用節省 '+fmt(crossSave)+'萬（編輯部 '+fmt(byKey.ed)+'、發行 '+fmt(byKey.is)+'；非業務部可控）'},
+       tgt:'(一)印製費節省 '+fmtPlain(S.pf*a)+'%<br>(二)廢書量減少 '+fmtPlain(S.sr*a)+'%，每本固定 '+D.uc+' 元', lev:'生產兩條線節省 '+fmt(prodSave)+'萬（印製費 '+fmt(byKey.pf)+'、廢書 '+fmt(byKey.sr)+'）'},
+      {t:'KPA 6<br>跨部門費用', tag:'跨部門', def:'請公司把跨部門費用收緊。', lead:'—', lag:'執行率 vs 時間進度',
+       tgt:'跨部門費用節省 '+fmtPlain(S.xd*a)+'%（基數 8,200萬）', lev:'跨部門費用節省 '+fmt(crossSave)+'萬（非業務部可控）'},
       {t:'＋1<br>團隊機制與人才', tag:'團隊', def:'讓團隊不靠主管一人也能運轉，並把人留住。', lead:'回報樣版準時完成率', lag:'人員留任率',
        tgt:'人力只做「自然離退不補」（不列金額，列為風險與備案）', lev:'無直接金額；影響 KPA 1～3 的執行'}
     ];
@@ -389,7 +387,7 @@
     $('k_be2').textContent = isFinite(be2)? fmtPlain(be2)+'%' : '—';
     $('conclusion').innerHTML =
       '<div class="crow"><span>115年現況 <b class="neg">-1,800萬</b></span><span>116年目標 <b class="'+cls(c.L+c.imp100)+'">'+fmt(c.L+c.imp100)+'萬</b></span></div>'+
-      '<div class="cline"><span class="k">控制項目：</span>生產印製（兩條線）、業務費、跨部門費用（編輯＋發行等）、營收（教＋）</div>'+
+      '<div class="cline"><span class="k">控制項目：</span>生產印製（兩條線）、業務費、跨部門費用、營收（教＋）</div>'+
       '<div class="cline"><span class="k">備註：</span>執行 '+(isFinite(be)?fmtPlain(be):'—')+'% 即開始轉正（下方比例可調）</div>';
     waterfall(c); contribTable(c); cards(c);
   }

@@ -116,17 +116,16 @@
     loss: -18000000,
     pbase: 38679573 + 41267127,
     scrap: 374500,
-    dy: 3500000,
-    yk: 800000, // 業補費＋科費合計 80萬（仕亨 12/17 決定）
-    ed: 74000000,  // 編輯部總金額（仕亨提供）
-    is: 8000000,   // 發行（仕亨提供）
+    biz: 3500000 + 800000, // 業務費＝客製 350萬＋科費＋業補 80萬
+    uc: 60,        // 廢書每本成本固定 60 元（仕亨 12/17）
+    cross: 82000000, // 跨部門費用基數 8,200萬（仕亨 12/17）
     ref: 47037168,
     text: 226000000 - 47037168,
     refReg114: [7277984,9773481,9739018,7356070,5439389,4718219],
     refReg115: [8722262,11351220,10030977,7284270,5348392,4300047],
     names: ["北一","北二","桃竹","中","雲嘉南","南"]
   };
-  var DEF = {gr:10, gt:3, dy:10, yk:10, pf:8, sr:50, uc:40, ed:3, is:3, ach:100};
+  var DEF = {gr:10, gt:3, bz:10, pf:8, sr:50, xd:3, ach:100};
   var S = JSON.parse(JSON.stringify(DEF));
 
   function $(id){return document.getElementById(id);}
@@ -136,7 +135,7 @@
   function fmtPlain(x,d){ return rnd(x).toLocaleString('zh-TW'); }
   function cls(x){return x>=0?'pos':'neg';}
 
-  var keys = ["gr","gt","dy","yk","pf","sr","uc","ed","is","ach"];
+  var keys = ["gr","gt","bz","pf","sr","xd","ach"];
   // 網址參數：讓六區均值子頁沿用主頁目前設定
   function readParams(){
     var q=new URLSearchParams(location.search);
@@ -154,12 +153,10 @@
     var items = [
       {k:'gr', g:'營收', name:'參考書', v: D.ref*S.gr/100/10000*a, color:'#2E86AB'},
       {k:'gt', g:'營收', name:'教科書', v: D.text*S.gt/100/10000*a, color:'#2E86AB'},
-      {k:'dy', g:'業務費', name:'代印收緊', v: D.dy*S.dy/100/10000*a, color:'#C0772B'},
-      {k:'yk', g:'業務費', name:'業補科費收緊', v: D.yk*S.yk/100/10000*a, color:'#C0772B'},
+      {k:'bz', g:'業務費', name:'業務費', v: D.biz*S.bz/100/10000*a, color:'#C0772B'},
       {k:'pf', g:'生產印製', name:'印製費', v: D.pbase*S.pf/100/10000*a, color:'#6C5B9E'},
-      {k:'sr', g:'生產印製', name:'廢書量', v: D.scrap*S.uc*S.sr/100/10000*a, color:'#6C5B9E'},
-      {k:'ed', g:'跨部門費用', name:'編輯部', v: D.ed*S.ed/100/10000*a, color:'#7F8C8D'},
-      {k:'is', g:'跨部門費用', name:'發行', v: D.is*S.is/100/10000*a, color:'#7F8C8D'}
+      {k:'sr', g:'生產印製', name:'廢書量', v: D.scrap*D.uc*S.sr/100/10000*a, color:'#6C5B9E'},
+      {k:'xd', g:'跨部門費用', name:'跨部門費用', v: D.cross*S.xd/100/10000*a, color:'#7F8C8D'}
     ];
     var imp = items.reduce(function(s,i){return s+i.v;},0); // 100%整體達成率下的淨改善（萬）
     // items already include ach; compute at 100% for break-even
