@@ -18,24 +18,8 @@
   .conclusion .crow b{font-size:20px;}
   .conclusion .cline{font-weight:500;font-size:15.5px;margin-top:4px;}
   .conclusion .cline .k{color:var(--navy);font-weight:700;}
-  a.jump{color:var(--navy);text-decoration:underline;font-weight:700;cursor:pointer;}
   .back{display:inline-block;margin-bottom:10px;color:#fff;background:var(--navy);padding:6px 12px;border-radius:5px;text-decoration:none;font-size:14px;}
   td.grp{background:#f3f7fb;font-weight:700;color:#1d3b57;}
-  .itemt{width:100%;border-collapse:separate;border-spacing:4px 4px;font-size:13.5px;}
-  .itemt th{background:#1F7A4D;color:#fff;border:none;padding:8px 6px;font-size:14.5px;}
-  .itemt td{border:none;text-align:left;vertical-align:top;padding:8px 8px;background:#EAF4EC;}
-  .itemt td.kn{background:#DDEDE1;text-align:center;vertical-align:middle;font-weight:700;color:#155c39;width:15%;}
-  .itemt .ld{color:#1F7A4D;font-weight:700;} .itemt .lg{color:#C0772B;font-weight:700;}
-  .itemt .lev{color:var(--navy);font-weight:700;}
-  .knote{border:2px solid #E08A2E;background:#FDF1E3;border-radius:4px;padding:8px 12px;margin-top:8px;font-size:13.5px;}
-  .knote b{color:#C0772B;}
-  @media (max-width:768px){
-    .itemt,.itemt tbody,.itemt tr,.itemt td{display:block;width:100%;}
-    .itemt thead{display:none;}
-    .itemt tr{margin-bottom:10px;border:1px solid #cfe3d4;border-radius:6px;overflow:hidden;}
-    .itemt td.kn{width:100%;text-align:left;background:#1F7A4D;color:#fff;}
-    .itemt td[data-l]::before{content:attr(data-l)"：";font-weight:700;color:#5d6b7a;}
-  }
   .layout{display:grid;grid-template-columns:380px 1fr;gap:16px;align-items:start;}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
   .panel h2,.block h2{margin:0 0 10px;font-size:17px;color:var(--navy);}
@@ -64,26 +48,11 @@
   th{background:#eaf0f6;color:#1d3b57;text-align:center;}
   td.l,th.l{text-align:left;}
   .tw{overflow-x:auto;}
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
-  .card{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden;display:flex;flex-direction:column;}
-  .card .hd{padding:8px 12px;color:#fff;font-weight:700;font-size:15.5px;}
-  .card .bd{padding:10px 12px;font-size:13.5px;}
-  .card .bd p{margin:3px 0;}
-  .card .lab{color:var(--muted);font-size:12px;}
-  .card .tgt{background:#f3f7fb;border-radius:5px;padding:6px 8px;margin-top:6px;}
-  .card .lev{margin-top:6px;font-weight:600;color:var(--navy);}
-  .hd-rev{background:#2E86AB;} .hd-cost{background:#C0772B;} .hd-prod{background:#6C5B9E;} .hd-oth{background:#7F8C8D;} .hd-team{background:#2E8B57;}
-  .tag{display:inline-block;font-size:11.5px;border:1px solid #aab6c2;border-radius:10px;padding:0 7px;margin-left:4px;color:#33475b;background:#fff;}
-  footer.src{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:13px;color:#33475b;}
-  footer.src h2{margin:0 0 8px;font-size:16px;color:var(--navy);}
-  footer.src ul{margin:4px 0 8px 18px;padding:0;}
   @media (max-width:1100px){
     .layout{grid-template-columns:1fr;}
-    .cards{grid-template-columns:repeat(2,1fr);}
     .kpis{grid-template-columns:repeat(2,1fr);}
   }
   @media (max-width:600px){
-    .cards{grid-template-columns:1fr;}
     .kpis{grid-template-columns:1fr 1fr;}
     .ctl{grid-template-columns:1fr 1fr;}
     .ctl label{grid-column:1 / span 2;}
@@ -153,26 +122,6 @@
     </div>
   </div>
 
-  <section class="block" style="margin-top:16px;">
-    <h2>各項行動與對應損益槓桿（目標值隨滑桿連動）</h2>
-    <div class="tw"><table class="itemt" id="cards"></table></div>
-    <div class="knote" id="knote"></div>
-  </section>
-
-  <footer class="src">
-    <h2>資料出處與計算方式</h2>
-    <ul>
-      <li><b>缺口</b>：-1,800萬＝仕亨給定（115年全年，含人事與總公司分攤）。</li>
-      <li><b>瑞楓 p2</b>：六區教科書本數、114／115參考書營業額（115合計 47,037,168）。</li>
-      <li><b>瑞楓 p6</b>：科費＋業補合計依仕亨修正為 80萬；113／114營收。</li>
-      <li><b>瑞楓 p7</b>：115預算與實支（至10月底）；115年全年營收約22,600萬；生產部 38,679,573、紙張 41,267,127、數媒處 34,719,820、業務部BPM 47,135,504。</li>
-      <li><b>瑞楓 p8</b>：172品項、749次初版，裁廢最少 374,500本。<b>p9、p10</b>：學用與教用印量與入庫差異；差異壓到5%以內可少印 5,590本（旁證，不併入計算）。</li>
-      <li><b>仕亨的假設</b>：業務費整合成一項（客製＋科費＋業補），基數＝客製 350萬＋科費、業補 80萬＝430萬，預設節省 10%；生產拆成印製費、廢書量兩條線；跨部門費用合成一項，基數 8,200萬，預設節省 3%；參考書+10%、教科書+3%；緩衝300～500萬。</li>
-      <li><b>推算</b>：教科書營收＝22,600萬-參考書；各項節省＝基數×比例×整體達成率；營收增收全額計入利潤；年度利潤＝起點＋各項貢獻。</li>
-      <li><b>廢書每本成本</b>：固定每本 60 元（仕亨 12/17）。</li>
-      <li><b>印製費基數不含數媒處</b>：印製費的手段（單價議價、合版、改印量級距）對應印刷與紙張；數媒處預算內容未拆給我們看。</li>
-    </ul>
-  </footer>
 </main>
 
 <script>
@@ -212,15 +161,6 @@
   function syncInputs(){
     keys.forEach(function(k){ $(k).value=S[k]; $(k+'_n').value=S[k]; });
   }
-  // 網址參數：讓六區均值子頁沿用主頁目前設定
-  function readParams(){
-    var q=new URLSearchParams(location.search);
-    keys.forEach(function(k){ if(q.has(k)){ var v=parseFloat(q.get(k)); if(!isNaN(v)){ S[k]=v; } } });
-  }
-  function paramString(){
-    return '?'+keys.map(function(k){return k+'='+S[k];}).join('&');
-  }
-  readParams();
   $('reset').addEventListener('click',function(){ S=JSON.parse(JSON.stringify(DEF)); syncInputs(); update(); });
 
   function calc(){
@@ -322,51 +262,10 @@
       });
       h+='<tr><td class="l grp">'+g.g+' 小計</td><td class="grp '+cls(g.v)+'">'+fmt(g.v)+'</td><td class="grp">'+pct(g.v)+'</td></tr>';
     });
-    h+='<tr><td class="l" colspan="2"><a class="jump" id="jump6" href="六區均值.html'+paramString()+'">淨改善合計（點此看六區均值）</a></td><td class="'+cls(c.imp)+'"><b>'+fmt(c.imp)+'</b></td><td>100%</td></tr>';
+    h+='<tr><td class="l" colspan="2">淨改善合計</td><td class="'+cls(c.imp)+'"><b>'+fmt(c.imp)+'</b></td><td>100%</td></tr>';
     h+='<tr><td class="l" colspan="2">起點：缺口 -1,800萬</td><td class="neg">'+fmt(c.L)+'</td><td></td></tr>';
     h+='<tr><td class="l" colspan="2"><b>年度利潤</b></td><td class="'+cls(c.profit)+'"><b>'+fmt(c.profit)+'</b></td><td></td></tr>';
     $('contrib').innerHTML=h;
-  }
-
-  function cards(c){
-    var a=c.a;
-    var byKey={}; c.items.forEach(function(i){byKey[i.k]=i.v;});
-    var gtEff = S.gt*a, grEff=S.gr*a;
-    var need = 250*gtEff/100;
-    var dret = 2.0*a* (S.gt/3);
-    var keep = 254*dret/100;
-    var addNew = Math.max(0, need-keep);
-    var tot114=D.refReg114.reduce(function(a,b){return a+b;},0);
-    var regTxt = D.names.map(function(nm,i){ return nm+' '+fmtPlain(D.ref*S.gr/100*(D.refReg114[i]/tot114)/10000*a)+'萬'; }).join('、');
-    var bizSave = byKey.bz;
-    var prodSave = byKey.pf+byKey.sr;
-    var crossSave = byKey.xd;
-    var list = [
-      {t:'營收<br>守城續用', tag:'', def:'把已經用南一的校科留住。', lead:'續用風險校科處理率', lag:'守城率（續用＋延用）',
-       tgt:'守城率 63% → '+fmtPlain(63.4+dret)+'%（+'+fmtPlain(dret)+' 個百分點）<br>對應教科書成長 +'+fmtPlain(gtEff)+'%', lev:'教科書營收增收 '+fmt(byKey.gt)+'萬'},
-      {t:'營收<br>破口拓點', tag:'', def:'打開沒用南一的校科。', lead:'未用南一校科破冰提案數', lag:'新選用校科冊數；全區佔有率',
-       tgt:'需多出 '+fmtPlain(need)+' 冊（北二規模 250 冊×教科書成長）<br>守城貢獻 '+fmtPlain(keep)+' 冊，新選用需增加 '+fmtPlain(addNew)+' 冊', lev:'教科書營收增收 '+fmt(byKey.gt)+'萬（與守城續用合計）'},
-      {t:'營收<br>參考書經營', tag:'', def:'靠業務自己的行銷能力把參考書做起來，把北二方法推到落後四區。', lead:'行銷SOP執行分數', lag:'參考書營業額成長率；偏科落差',
-       tgt:'全國參考書 +'+fmtPlain(grEff)+'%<br>各區應補（依114基數）：'+regTxt, lev:'參考書增收 '+fmt(byKey.gr)+'萬'},
-      {t:'業務費<br>投入效益', tag:'', def:'管客製、業補、科費：投入前效益提報，沒有先附目標校科和預期本數的申請就不核准。', lead:'投入前效益提報率', lag:'花費占業績比',
-       tgt:'業務費（客製＋科費＋業補）節省 '+fmtPlain(S.bz*a)+'%<br>基數 430萬', lev:'業務費節省 '+fmt(bizSave)+'萬'},
-      {t:'生產印製', tag:'', def:'(一)印製費＝單價議價、合版、改印量級距；(二)廢書量＝印量對準需求、減少裁廢。', lead:'印量與入庫差異占比（p9、p10）', lag:'裁廢本數（p8）',
-       tgt:'(一)印製費節省 '+fmtPlain(S.pf*a)+'%<br>(二)廢書量減少 '+fmtPlain(S.sr*a)+'%，每本固定 '+D.uc+' 元', lev:'生產兩條線節省 '+fmt(prodSave)+'萬（印製費 '+fmt(byKey.pf)+'、廢書 '+fmt(byKey.sr)+'）'},
-      {t:'跨部門費用', tag:'', def:'請公司把跨部門費用收緊。', lead:'—', lag:'執行率 vs 時間進度',
-       tgt:'跨部門費用節省 '+fmtPlain(S.xd*a)+'%（基數 8,200萬）', lev:'跨部門費用節省 '+fmt(crossSave)+'萬（非業務部可控）'},
-      {t:'團隊機制與人才', tag:'', def:'讓團隊不靠主管一人也能運轉，並把人留住。', lead:'回報樣版準時完成率', lag:'人員留任率',
-       tgt:'人力只做「自然離退不補」（不列金額，列為風險與備案）', lev:'無直接金額；影響營收三項的執行'}
-    ];
-    var h='<thead><tr><th>項目</th><th>KPI（【領】領先、【落】落後）</th><th>定義與行動</th><th>目標值</th><th>對應損益槓桿</th></tr></thead><tbody>';
-    h+=list.map(function(x){
-      return '<tr><td class="kn">'+x.t+'</td>'+
-        '<td data-l="KPI"><span class="ld">【領】</span>'+x.lead+'<br><span class="lg">【落】</span>'+x.lag+'</td>'+
-        '<td data-l="定義與行動">'+x.def+'</td>'+
-        '<td data-l="目標值">'+x.tgt+'</td>'+
-        '<td data-l="損益槓桿" class="lev">'+x.lev+'</td></tr>';
-    }).join('');
-    $('cards').innerHTML=h+'</tbody>';
-    $('knote').innerHTML='<b>整體達成率 '+fmtPlain(S.ach)+'%</b>：所有槓桿同時以同一比例達成，上表目標值已乘上整體達成率。';
   }
 
   function status(p){
@@ -389,7 +288,7 @@
       '<div class="crow"><span>115年現況 <b class="neg">-1,800萬</b></span><span>116年目標 <b class="'+cls(c.L+c.imp100)+'">'+fmt(c.L+c.imp100)+'萬</b></span></div>'+
       '<div class="cline"><span class="k">控制項目：</span>生產印製（兩條線）、業務費、跨部門費用、營收（教＋）</div>'+
       '<div class="cline"><span class="k">備註：</span>執行 '+(isFinite(be)?fmtPlain(be):'—')+'% 即開始轉正（下方比例可調）</div>';
-    waterfall(c); contribTable(c); cards(c);
+    waterfall(c); contribTable(c);
   }
   syncInputs(); update();
   window.__calc = calc; // 供測試
